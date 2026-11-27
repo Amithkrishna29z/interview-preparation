@@ -956,3 +956,7 @@ Good luck with your job search!
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)

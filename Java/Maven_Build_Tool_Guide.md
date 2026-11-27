@@ -387,3 +387,7 @@ compileOnly     ≈ provided
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)

@@ -31,3 +31,7 @@ Kubernetes (K8s) automates running containers across many machines: **deployment
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full Kubernetes deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [AWS Cloud — Awareness Notes](AWS_Cloud_Interview_Questions.md)

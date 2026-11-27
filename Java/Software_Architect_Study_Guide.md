@@ -14,3 +14,7 @@ For the **junior-relevant slice** of these topics (at awareness depth), use the 
 ---
 
 *Trimmed to a pointer for junior job prep. Restore the full Software Architect guide from version control once you're hired and ready to grow toward it.*
+
+---
+
+> **Next:** [Backend Engineering Mastery Roadmap — Deferred](Backend_Engineering_Mastery_Roadmap.md)

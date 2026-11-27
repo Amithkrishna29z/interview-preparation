@@ -12,3 +12,7 @@ Focus your prep time on Java, Spring Boot, SQL, REST, testing, Git, and Docker b
 ---
 
 *Trimmed to a pointer for junior job prep. Restore the full Kubernetes learning guide from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Kubernetes — Awareness Notes](Kubernetes_Interview_Questions.md)

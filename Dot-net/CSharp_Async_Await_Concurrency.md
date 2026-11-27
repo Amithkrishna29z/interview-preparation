@@ -689,3 +689,7 @@ BEST PRACTICES
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)

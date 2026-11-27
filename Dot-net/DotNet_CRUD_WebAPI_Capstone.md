@@ -692,3 +692,7 @@ GOLDEN RULES:
 *This capstone combines: `ASPNET_Core_Web_API_Guide.md`, `Entity_Framework_Core_Guide.md`, `DependencyInjection_And_Middleware_Guide.md`, `ASPNET_Core_Security_JWT_Identity.md`, `DotNet_Testing_xUnit_Moq_Guide.md`. Deploy it with `DotNet_Deployment_And_Ops.md`.*
 
 *Last Updated: 2026-07-09*
+
+---
+
+> **Next:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)

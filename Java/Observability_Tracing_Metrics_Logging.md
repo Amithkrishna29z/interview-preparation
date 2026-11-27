@@ -21,3 +21,7 @@ The one piece a junior does touch: **Spring Boot Actuator** — add `spring-boot
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full observability deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Vim & Nano — Survival Notes](Vim_Nano_Editor_Study_Guide.md)

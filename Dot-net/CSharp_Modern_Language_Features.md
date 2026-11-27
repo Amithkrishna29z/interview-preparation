@@ -500,3 +500,7 @@ GOLDEN RULES:
 *Related guides: `CSharp_Fundamentals_For_Java_Devs.md`, `CSharp_OOP_And_Type_System.md` (records/structs), `CSharp_LINQ_Guide.md` (yield & lazy eval).*
 
 *Last Updated: 2026-07-09*
+
+---
+
+> **Next:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)

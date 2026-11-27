@@ -802,3 +802,7 @@ HTML ENTITIES
 ---
 
 *Last updated: 2026-06-18 | Part of the Interview Preparation Documentation Repository*
+
+---
+
+> **Next:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)

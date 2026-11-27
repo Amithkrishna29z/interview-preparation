@@ -527,3 +527,7 @@ EFFECTIVE JAVA ITEMS TO NAME-DROP
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Streams & Lambdas Interview Questions & Study Guide](Java_Streams_And_Lambdas_Guide.md)

@@ -31,3 +31,7 @@ public interface OrderClient {
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full Spring Cloud guide from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Spring WebFlux & Reactive Programming — Awareness Notes](Spring_WebFlux_Reactive.md)

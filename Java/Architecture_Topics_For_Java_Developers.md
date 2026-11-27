@@ -14,3 +14,7 @@
 ---
 
 *Trimmed to a pointer for junior job prep. Restore the full architecture survey from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Software Architect Study Guide — Deferred](Software_Architect_Study_Guide.md)

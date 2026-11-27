@@ -491,3 +491,7 @@ Redis vs Memcached: Redis wins on data structures, persistence, pub/sub, cluster
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [SQL Advanced Window Functions & Query Optimization — Awareness Notes](SQL_Advanced_Window_Functions.md)

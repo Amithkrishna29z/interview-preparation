@@ -661,3 +661,7 @@ DON'T
 ```
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)

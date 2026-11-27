@@ -450,3 +450,7 @@ GOLDEN RULES:
 *Related guides: `CSharp_LINQ_Guide.md` (delegates in action), `DependencyInjection_And_Middleware_Guide.md` (delegate-based pipeline), `CSharp_Async_Await_Concurrency.md` (delegates + Task).*
 
 *Last Updated: 2026-07-09*
+
+---
+
+> **Next:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)

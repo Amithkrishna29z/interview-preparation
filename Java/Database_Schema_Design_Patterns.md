@@ -908,3 +908,7 @@ Legacy/simple random UUID needed?        → UUID v4 (avoid for clustered PK)
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)

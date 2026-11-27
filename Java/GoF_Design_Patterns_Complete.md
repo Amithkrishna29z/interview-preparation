@@ -374,3 +374,7 @@ BEHAVIORAL — how objects talk and behave
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Software Engineering Principles Interview Questions](Software_Engineering_Principles_Interview_Questions.md)

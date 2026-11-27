@@ -21,3 +21,7 @@ For most junior Spring Boot apps, the practical version is the familiar **Contro
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full Clean Architecture guide from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Architecture Topics for Java Developers — Deferred](Architecture_Topics_For_Java_Developers.md)

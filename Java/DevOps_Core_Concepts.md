@@ -26,3 +26,7 @@ DevOps is a **culture + set of practices** that unites development and operation
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full DevOps survey from version control when you're ready to study it.*
+
+---
+
+> **Next:** [CI/CD Pipelines — Awareness Notes](CI_CD_Pipelines_Deep_Dive.md)

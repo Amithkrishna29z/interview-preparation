@@ -831,3 +831,7 @@ BACKGROUND WORK:
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)

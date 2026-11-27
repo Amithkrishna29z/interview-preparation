@@ -448,3 +448,7 @@ mysqldump -u root -p database > backup.sql
 6. **Data types** — smallest sufficient type; `DECIMAL` (not `FLOAT`) for money.
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)

@@ -715,3 +715,7 @@ ASP.NET CORE GLOBAL HANDLING (≈ Spring @ControllerAdvice)
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)

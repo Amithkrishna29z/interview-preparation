@@ -635,3 +635,7 @@ new keyword: {} → set __proto__ → run constructor → return object
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [TypeScript: From Beginner to Advanced](typescript.md)

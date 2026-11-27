@@ -851,3 +851,7 @@ REMEMBER (Java vs C#)
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)

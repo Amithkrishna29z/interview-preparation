@@ -476,3 +476,7 @@ DLT (Dead Letter Topic) → messages that fail after all retries
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)

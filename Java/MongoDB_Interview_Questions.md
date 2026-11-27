@@ -423,3 +423,7 @@ try {
 **Key update operators:** `$set`, `$inc`, `$unset`, `$push`, `$pull`, `$addToSet`, `$currentDate`
 
 **Key query operators:** `$gt`, `$gte`, `$lt`, `$lte`, `$eq`, `$ne`, `$in`, `$nin`, `$exists`, `$or`, `$and`, `$all`, `$size`, `$text`
+
+---
+
+> **Next:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)

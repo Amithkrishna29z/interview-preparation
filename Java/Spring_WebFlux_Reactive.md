@@ -33,3 +33,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full reactive deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [System Design & Microservices Interview Questions](System_Design_Microservices_Interview_Questions.md)

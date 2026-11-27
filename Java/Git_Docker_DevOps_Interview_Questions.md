@@ -443,3 +443,7 @@ jobs:
 3. **Never commit secrets** (passwords, API keys) to Git
 4. **Docker**: containers are ephemeral — data is lost on stop unless using volumes
 5. **CI/CD**: be ready to draw the pipeline on a whiteboard
+
+---
+
+> **Next:** [Docker Concepts - Interview Preparation Study Guide](Docker_Concepts_Study_Guide.md)

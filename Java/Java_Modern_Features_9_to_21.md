@@ -623,3 +623,7 @@ Sequenced colls.   → consistent getFirst()/getLast()/reversed() everywhere
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)

@@ -651,3 +651,7 @@ TOP PITFALLS:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)

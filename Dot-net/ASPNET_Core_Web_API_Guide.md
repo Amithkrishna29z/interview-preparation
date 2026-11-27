@@ -1037,3 +1037,7 @@ CORS / HTTPS / HEALTH
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)

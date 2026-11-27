@@ -928,3 +928,7 @@ RULES:   one concept/test · no logic in tests · deterministic · fast · isola
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)

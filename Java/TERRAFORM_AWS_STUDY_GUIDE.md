@@ -19,3 +19,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full Terraform study guide from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Networking Concepts for Cloud & DevOps — Deferred](Networking_Concepts_Cloud_DevOps.md)

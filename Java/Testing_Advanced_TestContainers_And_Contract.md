@@ -19,3 +19,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full advanced-testing deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [HTML Interview Preparation Guide](HTML_Interview_Questions.md)

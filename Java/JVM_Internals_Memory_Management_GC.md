@@ -281,3 +281,7 @@ LEAK CAUSES: static collections, unclosed resources, underegistered listeners,
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)

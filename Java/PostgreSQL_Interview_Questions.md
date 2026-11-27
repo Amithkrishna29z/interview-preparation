@@ -287,3 +287,7 @@ UPDATE table SET data = data || '{"new": "value"}'::jsonb;
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)

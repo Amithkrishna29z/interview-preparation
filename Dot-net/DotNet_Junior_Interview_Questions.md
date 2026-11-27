@@ -1309,3 +1309,7 @@ SOLID               : SRP, OCP, LSP, ISP, DIP — DI container enables DIP
 ```
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)

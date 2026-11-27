@@ -732,3 +732,7 @@ IQueryable  -> EF Core translates to SQL (keep it IQueryable, ToList() ONCE at t
 ```
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)

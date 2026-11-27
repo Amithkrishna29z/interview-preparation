@@ -496,3 +496,7 @@ docker image prune       docker rm                  docker volume create
 ---
 
 *Last updated: 2026-06-18*
+
+---
+
+> **Next:** [DevOps Core Concepts — Awareness Notes](DevOps_Core_Concepts.md)

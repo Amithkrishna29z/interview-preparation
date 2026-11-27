@@ -778,3 +778,7 @@ body { display: grid; grid-template-rows: auto 1fr auto; min-height: 100vh; }
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)

@@ -562,3 +562,7 @@ StackOverflowError       → bidirectional recursion in JSON
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)

@@ -51,3 +51,7 @@ u                  # undo          Ctrl+r  redo
 ---
 
 *Trimmed to survival level for junior job prep. Restore the full Vim/Nano guide from version control if you want to go deeper.*
+
+---
+
+> **Next:** [Apache Kafka Interview Questions & Study Guide](Kafka_Interview_Questions.md)

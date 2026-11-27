@@ -21,3 +21,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full distributed-systems deep-dive from version control when you're ready to study system design.*
+
+---
+
+> **Next:** [GoF Design Patterns — Java Interview Guide](GoF_Design_Patterns_Complete.md)

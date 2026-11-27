@@ -14,3 +14,7 @@ For the **immediate junior path**, use:
 ---
 
 *Trimmed to a pointer for junior job prep. Restore the full mastery roadmap from version control once you're hired and ready to level up.*
+
+---
+
+> **Next:** [World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)](World_Class_Software_Engineer_Roadmap.md)

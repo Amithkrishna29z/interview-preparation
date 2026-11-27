@@ -420,3 +420,7 @@ TOP PITFALLS:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)

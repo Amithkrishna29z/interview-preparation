@@ -361,3 +361,7 @@ Login → backend validates → signs JWT → frontend stores in localStorage �
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Full Stack Junior Java Developer — Interview Master Cheat Sheet](MASTER_CHEAT_SHEET.md)

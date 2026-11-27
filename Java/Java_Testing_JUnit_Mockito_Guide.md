@@ -522,3 +522,7 @@ TDD: RED (failing test) → GREEN (minimum code) → REFACTOR
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)

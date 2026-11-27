@@ -659,3 +659,7 @@ OPTIONAL
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)

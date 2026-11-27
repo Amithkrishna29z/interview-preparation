@@ -910,3 +910,7 @@ SPRING -> ASP.NET QUICK MAP
 ---
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)

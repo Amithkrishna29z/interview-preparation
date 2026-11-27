@@ -639,3 +639,7 @@ COLLECTION EXPRESSIONS (C# 12)
 ```
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)

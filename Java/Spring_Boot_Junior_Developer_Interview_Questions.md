@@ -767,3 +767,7 @@ logging.file.name=application.log
 5. Draw on hands-on experience when possible
 
 **Last Updated:** 2026-06-18
+
+---
+
+> **Next:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)

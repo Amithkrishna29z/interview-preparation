@@ -35,3 +35,7 @@
 ---
 
 *Trimmed to the junior slice for job prep. Restore the full mastery roadmap from version control once you're hired and ready to level up.*
+
+---
+
+> **Next:** [Data Structures & Algorithms (DSA) Interview Questions](DSA_Interview_Questions.md)

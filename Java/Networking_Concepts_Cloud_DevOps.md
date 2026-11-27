@@ -12,3 +12,7 @@
 ---
 
 *Trimmed to a pointer for junior job prep. Restore the full cloud/DevOps networking guide from version control when you're ready to study it.*
+
+---
+
+> **Next:** [🌐 Networking Concepts — Interview Questions](Networking_Interview_Questions.md)

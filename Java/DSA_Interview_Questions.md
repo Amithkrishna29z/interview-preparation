@@ -536,3 +536,7 @@ It maintains a contiguous subarray between two pointers, expanding right and shr
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)

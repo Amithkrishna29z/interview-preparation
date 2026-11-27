@@ -568,3 +568,7 @@ class UserControllerTest {
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Clean Architecture — Awareness Notes](Clean_Architecture_Study_Guide.md)

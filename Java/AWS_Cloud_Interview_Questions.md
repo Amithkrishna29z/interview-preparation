@@ -30,3 +30,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full AWS deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Terraform + AWS — Awareness Notes](TERRAFORM_AWS_STUDY_GUIDE.md)

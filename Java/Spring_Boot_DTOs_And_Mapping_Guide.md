@@ -475,3 +475,7 @@ Common pitfalls:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)

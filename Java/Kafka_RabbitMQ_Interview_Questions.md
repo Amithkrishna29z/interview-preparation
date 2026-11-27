@@ -473,3 +473,7 @@ Need request-reply / RPC?         → RabbitMQ
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)

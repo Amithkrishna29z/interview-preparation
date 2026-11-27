@@ -435,3 +435,7 @@ Common mistakes:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)

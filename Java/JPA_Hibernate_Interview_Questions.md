@@ -705,3 +705,7 @@ HikariCP → default connection pool in Spring Boot
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)

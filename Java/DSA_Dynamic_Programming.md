@@ -851,3 +851,7 @@ Space Optimization:
   dp[i][j] = f(dp[i-1][...])   → 1D array + careful direction
   Need reconstruction?          → Keep full table
 ```
+
+---
+
+> **Next:** [HR & Behavioral Interview Questions](HR_Behavioral_Interview_Questions.md)

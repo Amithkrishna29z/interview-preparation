@@ -341,3 +341,7 @@ HashMap:     get/put/containsKey/remove=O(1) average, O(n) worst
 
 ---
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Exception Handling Interview Questions & Study Guide](Java_Exception_Handling_Guide.md)

@@ -25,3 +25,7 @@ A typical pipeline: **checkout → build → unit tests → package (e.g., Docke
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full CI/CD deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Kubernetes Learning Guide — Deferred](Kubernetes_Learning_Guide.md)

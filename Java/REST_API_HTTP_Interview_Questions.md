@@ -419,3 +419,7 @@ GET    /api/users/{id}/orders → get user's orders
 3. **401** = not logged in, **403** = logged in but no permission
 4. Pagination: use `Page<T>` with `Pageable` in Spring Boot
 5. Versioning: URL path versioning is simplest and most common
+
+---
+
+> **Next:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)

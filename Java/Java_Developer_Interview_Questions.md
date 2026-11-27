@@ -1060,3 +1060,7 @@ Throwable
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)

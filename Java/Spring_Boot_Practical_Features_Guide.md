@@ -534,3 +534,7 @@ Tip    : wrap send call in @Async so HTTP response is not blocked
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)

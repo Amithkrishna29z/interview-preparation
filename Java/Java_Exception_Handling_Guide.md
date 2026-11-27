@@ -455,3 +455,7 @@ DON'T: swallow (empty catch), return from finally, catch Throwable/Error
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)

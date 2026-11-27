@@ -497,3 +497,7 @@ HTTP Request → DispatcherServlet → SecurityFilterChain
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)

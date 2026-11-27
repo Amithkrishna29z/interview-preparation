@@ -429,3 +429,7 @@ PACKAGE RENAME
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)

@@ -311,3 +311,7 @@ I'm excited about this opportunity because [company-specific reason]."
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)

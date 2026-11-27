@@ -1054,3 +1054,7 @@ SEEDING
 ```
 
 *Last Updated: 2026-06-16*
+
+---
+
+> **Next:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)

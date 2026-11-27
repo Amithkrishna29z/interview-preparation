@@ -381,3 +381,7 @@ CROSS-REFERENCES
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Maven Build Tool Guide (Spring Boot Focus)](Maven_Build_Tool_Guide.md)

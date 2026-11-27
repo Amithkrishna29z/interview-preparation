@@ -405,3 +405,7 @@ WebSocket = Persistent, full-duplex, real-time connection
 6. **Ports** — SSH (22), DNS (53), HTTP (80), HTTPS (443), MySQL (3306), PostgreSQL (5432)
 7. **Load Balancing** — Round Robin, Least Connections; Layer 4 vs Layer 7
 8. **WebSockets** — persistent full-duplex vs HTTP polling; use cases: chat, live data
+
+---
+
+> **Next:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)

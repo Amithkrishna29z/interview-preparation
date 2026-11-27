@@ -459,3 +459,7 @@ type EventName<T extends string> = `on${Capitalize<T>}`;
 > - [Official TypeScript Docs](https://www.typescriptlang.org/docs/)
 > - [TypeScript Playground](https://www.typescriptlang.org/play)
 > - [TypeScript Deep Dive (Book)](https://basarat.gitbook.io/typescript/)
+
+---
+
+> **Next:** [React.js Interview Preparation Guide](React_Interview_Questions.md)

@@ -416,3 +416,7 @@ BCrypt properties: each hash is unique (salt included), same password produces d
 4. Client sends: GET /api/data  +  Authorization: Bearer <token>
 5. Server: validate signature → extract user → check permissions → respond
 ```
+
+---
+
+> **Next:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)

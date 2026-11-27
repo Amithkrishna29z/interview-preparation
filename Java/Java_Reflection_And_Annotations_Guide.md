@@ -583,3 +583,7 @@ COMMON BUGS:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)

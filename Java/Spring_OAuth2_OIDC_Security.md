@@ -45,3 +45,7 @@
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full OAuth2/OIDC deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Java Testing — JUnit 5, Mockito & Spring Boot Test Guide](Java_Testing_JUnit_Mockito_Guide.md)

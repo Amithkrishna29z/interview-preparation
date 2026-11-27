@@ -466,3 +466,7 @@ TOP GOTCHAS:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)

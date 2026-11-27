@@ -359,3 +359,7 @@ String ↔ int:
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Collections Framework – Internal Working](Java_Collections_Framework_Internal_Working.md)

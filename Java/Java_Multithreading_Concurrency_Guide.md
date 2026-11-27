@@ -485,3 +485,7 @@ wait() vs sleep():
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Java Modern Features: Java 9 to Java 21 — Complete Interview Guide](Java_Modern_Features_9_to_21.md)

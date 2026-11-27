@@ -29,3 +29,7 @@ FROM employees;
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full advanced-SQL deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Database Migrations: Flyway & Liquibase in Spring Boot](Database_Migrations_Flyway_Liquibase_Guide.md)

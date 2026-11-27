@@ -23,3 +23,7 @@ In microservices, each service owns its own database, so you **can't use one ACI
 ---
 
 *Trimmed to awareness level for junior job prep. Restore the full Saga/CQRS/Event-Sourcing deep-dive from version control when you're ready to study it.*
+
+---
+
+> **Next:** [Distributed Systems Core Concepts — Awareness Notes](Distributed_Systems_Core_Concepts_Study_Guide.md)

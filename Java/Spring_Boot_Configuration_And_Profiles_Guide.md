@@ -415,3 +415,7 @@ COMMON ENV VARS SPRING BOOT READS
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring Boot DTOs & Entity↔DTO Mapping Guide](Spring_Boot_DTOs_And_Mapping_Guide.md)

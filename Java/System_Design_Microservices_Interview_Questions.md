@@ -383,3 +383,7 @@ public class EmailService {
 6. Database (MySQL/PostgreSQL)
 7. Message Queue (Kafka/RabbitMQ — async tasks)
 ```
+
+---
+
+> **Next:** [Microservices: Saga, CQRS & Event Sourcing — Awareness Notes](Microservices_Saga_CQRS_EventSourcing.md)

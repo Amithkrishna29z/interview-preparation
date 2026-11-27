@@ -162,3 +162,7 @@ Core Java  ─►  Spring Boot  ─►  Persistence  ─►  REST + Security  �
 ```
 
 **Minimum viable junior backend path:** P1 → P2 → P3 → P4 → P5 → P10 → P11, then add P6 for the "full-stack" label.
+
+---
+
+> **Next:** [☕ Java Data Types — Complete Notes](Java_Data_Types_Notes.md)

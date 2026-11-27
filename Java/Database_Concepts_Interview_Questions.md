@@ -490,3 +490,7 @@ CREATE INDEX idx_composite ON table(col1, col2);
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)

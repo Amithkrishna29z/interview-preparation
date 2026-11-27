@@ -457,3 +457,7 @@ GOLDEN RULES:
 *Reuse for concepts: `Docker_Concepts_Study_Guide.md`, `Kubernetes_Learning_Guide.md`, `CI_CD_Pipelines_Deep_Dive.md`. Builds on the app from `DotNet_CRUD_WebAPI_Capstone.md`.*
 
 *Last Updated: 2026-07-09*
+
+---
+
+> **Next:** [Microsoft SQL Server — A Study Guide for .NET Developers (Coming From Java/MySQL)](SQL_Server_Guide_For_DotNet.md)

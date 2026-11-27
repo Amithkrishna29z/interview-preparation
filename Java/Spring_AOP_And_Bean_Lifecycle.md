@@ -442,3 +442,7 @@ Prototype in singleton → injected once, acts singleton. Fix: ObjectProvider / 
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Next:** [Spring / Jakarta Bean Validation Interview Questions & Study Guide](Spring_Bean_Validation_Guide.md)

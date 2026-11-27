@@ -25,3 +25,7 @@
 ---
 
 *Trimmed to awareness level for junior Java full-stack prep. Restore the full Next.js guide from version control if a role calls for it.*
+
+---
+
+> **Next:** [Full-Stack Integration: Connecting React/Next.js to Spring Boot](Full_Stack_Integration_React_Spring_Boot_Guide.md)

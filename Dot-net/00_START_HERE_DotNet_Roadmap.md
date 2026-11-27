@@ -264,3 +264,7 @@ GOLDEN RULES:
 *Study order: Guides 1 → 17. Language + Guides 14–15 in Weeks 1–2; build the Guide 16 capstone and skim Guide 17 in Week 4; drill interview questions (13) last. Guide 18 (SQL Server) pairs with Guide 9 (EF Core) in Week 3.*
 
 *Last Updated: 2026-07-14*
+
+---
+
+> **Next:** [C# Fundamentals for Java Developers](CSharp_Fundamentals_For_Java_Devs.md)
