@@ -1,5 +1,7 @@
 # HTML Interview Preparation Guide
 
+> **Next:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)
+
 > A guide covering core HTML concepts with code examples and interview tips for junior developers.
 
 ---

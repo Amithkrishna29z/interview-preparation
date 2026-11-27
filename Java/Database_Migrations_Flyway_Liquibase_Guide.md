@@ -1,5 +1,7 @@
 # Database Migrations: Flyway & Liquibase in Spring Boot
 
+> **Next:** [Database Schema Design Patterns — Full Stack Java Developer Interview Preparation](Database_Schema_Design_Patterns.md)
+
 > **How to use this guide (junior dev):** The single most-asked interview question in this space is **"Why not just use `ddl-auto=update` in production?"** — start with [Section 1](#1-the-problem-ddl-auto-in-production) and be able to answer it cold. After that, interviewers expect you to know how Flyway file naming works and why you must never edit an applied migration.
 
 ---

@@ -1,5 +1,7 @@
 # .NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers
 
+> **Next:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)
+
 ## Overview
 
 If you already understand the **JVM**, its **heap**, and **garbage collection**, you are roughly 80% of the way to understanding the **.NET runtime**. The concepts map almost one-to-one — only the names and a few design decisions differ.

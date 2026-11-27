@@ -1,5 +1,7 @@
 # Project Presentation Walkthrough Guide
 
+> **Next:** [Full Stack Junior Java Developer — Interview Master Cheat Sheet](MASTER_CHEAT_SHEET.md)
+
 ## Overview
 
 "Walk me through your project" is the question that can make or break a junior interview. For developers with limited work experience, a personal or portfolio project is often the **centerpiece** of the technical interview. This guide gives you a repeatable structure to present any full-stack Spring Boot + React project confidently, handle follow-up questions, and demonstrate the engineering judgment interviewers are actually looking for.

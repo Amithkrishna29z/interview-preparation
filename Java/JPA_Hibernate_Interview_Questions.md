@@ -1,5 +1,7 @@
 # JPA & Hibernate Interview Questions & Study Guide
 
+> **Next:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)
+
 ## Overview
 
 JPA (Java Persistence API) and Hibernate are the backbone of data access in Spring Boot applications. This is one of the most heavily tested topics in Java backend interviews — expect questions on entity relationships, fetch strategies, transactions, and the N+1 problem.

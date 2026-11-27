@@ -1,5 +1,7 @@
 # C# Fundamentals for Java Developers
 
+> **Next:** [C# OOP and Type System (for Java Developers)](CSharp_OOP_And_Type_System.md)
+
 ## Overview
 
 If you already know Java, you know roughly 80% of C#. Both are statically-typed, object-oriented, garbage-collected languages with C-style syntax that compile to an intermediate bytecode (Java → JVM bytecode, C# → IL/CIL run on the .NET runtime). This guide maps the **fundamentals** of C# onto the Java concepts you already understand, so you stop memorizing and start translating. We use modern C# (.NET 8+). Wherever C# does something differently — properties instead of getter/setter boilerplate, `decimal` for money, value types via `struct`, real nullable value types — we call it out explicitly. Deeper topics (collections, LINQ, async, value-type internals) have their own guides; this one is your "Core Java basics" equivalent.

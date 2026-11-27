@@ -1,5 +1,7 @@
 # Entity Framework Core — A Study Guide for JPA/Hibernate Developers
 
+> **Next:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)
+
 ## Overview
 
 **Entity Framework Core (EF Core)** is the modern, open-source, cross-platform **Object-Relational Mapper (ORM)** for .NET. If you come from the Java world, EF Core is to .NET what **JPA + Hibernate** is to Java: it lets you work with a relational database using C# objects instead of writing raw SQL, handles change tracking, generates SQL, manages relationships, and provides a migration system.

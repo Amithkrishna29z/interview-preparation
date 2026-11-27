@@ -1,5 +1,7 @@
 # HR & Behavioral Interview Questions
 
+> **Next:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)
+
 > Technical skills get you the interview — soft skills get you the job. Prepare these answers!
 
 ---

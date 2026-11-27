@@ -1,5 +1,7 @@
 # REST API & HTTP Concepts Interview Questions
 
+> **Next:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)
+
 > Every full-stack Java developer must know REST API design inside out!
 
 ---

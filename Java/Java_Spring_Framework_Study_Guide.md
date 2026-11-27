@@ -1,5 +1,7 @@
 # Java Spring Framework – Complete Study Guide
 
+> **Next:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)
+
 ## Table of Contents
 1. [What is Spring?](#1-what-is-spring)
 2. [Inversion of Control (IoC) & Dependency Injection (DI)](#2-inversion-of-control-ioc--dependency-injection-di)

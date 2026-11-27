@@ -1,5 +1,7 @@
 # Networking Concepts for Cloud & DevOps — Deferred
 
+> **Next:** [🌐 Networking Concepts — Interview Questions](Networking_Interview_Questions.md)
+
 > **Scope note (junior job prep):** This file overlapped the general networking guide and added **cloud/DevOps-specific networking** (VPC, VPN/private connectivity, Kubernetes networking, service mesh) that is **deferred for later study**.
 >
 > - For the **networking fundamentals** a junior should know (OSI model, TCP/UDP, DNS, HTTP/HTTPS/TLS, ports, proxies, load balancing, CDN, WebSockets), use **`Networking_Interview_Questions.md`**, which is kept in full.

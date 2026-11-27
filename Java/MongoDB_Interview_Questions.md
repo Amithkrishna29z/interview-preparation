@@ -1,5 +1,7 @@
 # MongoDB Interview Questions & Answers
 
+> **Next:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)
+
 ## MongoDB Basics
 
 ### Q1: What is MongoDB and why is it used?

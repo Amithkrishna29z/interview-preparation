@@ -1,5 +1,7 @@
 # C# Exception Handling — A Guide for Java Developers
 
+> **Next:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)
+
 ## Overview
 
 If you already know Java exception handling, you know 80% of C# exception handling. The mechanics (`try`/`catch`/`finally`, throwing, catching by type, a class hierarchy rooted at a base `Exception` type) are almost identical. This guide focuses on the **differences that trip up Java developers** and the C#-specific features you'll be asked about in a junior .NET interview.

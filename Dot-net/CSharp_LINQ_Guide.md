@@ -1,5 +1,7 @@
 # C# LINQ Study Guide (for Java Devs Who Know Streams)
 
+> **Next:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)
+
 ## Overview
 
 **LINQ (Language Integrated Query)** is C#'s built-in querying language. If you know the **Java Streams API**, you already know 80% of LINQ — it's the same idea (declarative, chainable operations over a sequence) but baked directly into the C# language with extra syntax sugar.

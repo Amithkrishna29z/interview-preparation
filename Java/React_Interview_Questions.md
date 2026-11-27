@@ -1,5 +1,7 @@
 # React.js Interview Preparation Guide
 
+> **Next:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)
+
 > A guide covering React concepts for junior developers, with code examples and interview tips.
 
 ---

@@ -1,5 +1,7 @@
 # Apache Kafka Interview Questions & Study Guide
 
+> **Next:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)
+
 ## Overview
 
 Kafka is the industry-standard distributed event streaming platform, central to microservices architectures. If you're applying for a Java backend or full-stack role, expect Kafka questions — especially around topics, partitions, consumer groups, delivery semantics, and Spring Kafka.

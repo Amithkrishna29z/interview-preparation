@@ -1,5 +1,7 @@
 # Terraform + AWS — Awareness Notes
 
+> **Next:** [Networking Concepts for Cloud & DevOps — Deferred](Networking_Concepts_Cloud_DevOps.md)
+
 > **Scope note (junior job prep):** Terraform / Infrastructure-as-Code is **cloud-provisioning tooling deferred for later study** — not needed to get hired as a junior full-stack developer. This file is trimmed to a one-paragraph awareness note. The full study guide (provider/vpc/ec2 `.tf` breakdowns, networking, security groups, workflow commands) remains in git history.
 
 ---

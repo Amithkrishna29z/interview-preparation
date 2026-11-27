@@ -1,5 +1,7 @@
 # TypeScript: From Beginner to Advanced
 
+> **Next:** [React.js Interview Preparation Guide](React_Interview_Questions.md)
+
 > A comprehensive guide covering core TypeScript concepts with practical examples.
 
 ---

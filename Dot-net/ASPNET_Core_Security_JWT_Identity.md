@@ -1,5 +1,7 @@
 # ASP.NET Core Security: JWT, Identity & Authorization
 
+> **Next:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)
+
 ## Overview
 
 This guide teaches **security in modern ASP.NET Core (.NET 8+)** for a developer who already knows **Spring Security and JWT** in the Java world. The goal: stop translating in your head and start mapping concepts directly. Almost everything you know from Spring has a near-exact twin in ASP.NET Core — the names differ, but the ideas are identical.

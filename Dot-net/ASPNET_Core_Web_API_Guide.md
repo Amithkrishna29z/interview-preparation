@@ -1,5 +1,7 @@
 # ASP.NET Core Web API — A Spring Boot Developer's Guide
 
+> **Next:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)
+
 ## Overview
 
 If you already know **Spring Boot**, you know 80% of ASP.NET Core — the names are just different. Both are batteries-included web frameworks built on a similar philosophy: convention over configuration, dependency injection everywhere, a request pipeline made of pluggable pieces, and annotations/attributes that turn plain classes into HTTP endpoints.

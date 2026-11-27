@@ -1,5 +1,7 @@
 # Database Schema Design Patterns — Full Stack Java Developer Interview Preparation
 
+> **Next:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)
+
 ## Overview
 
 Covers the core database design concepts a junior full-stack Java developer needs for interviews: ERD fundamentals, normalization, primary key strategies, relationship patterns, soft delete, auditing, pagination, common domain schemas, JPA inheritance, and indexing.

@@ -1,5 +1,7 @@
 # Java Streams & Lambdas Interview Questions & Study Guide
 
+> **Next:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)
+
 ## Overview
 
 Java 8 introduced **lambdas** and the **Streams API** to bring functional programming to Java:

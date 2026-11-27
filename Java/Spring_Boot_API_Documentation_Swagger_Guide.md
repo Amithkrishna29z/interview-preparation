@@ -1,5 +1,7 @@
 # Spring Boot API Documentation with springdoc-openapi / Swagger UI
 
+> **Next:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)
+
 ## Overview
 
 API documentation is how you tell the rest of the team — and your future self — what your endpoints do. Good docs let frontend developers call your API without reading your source code, let QA test interactively without Postman, and act as a living contract between services. This guide covers the only correct tool for Spring Boot 3: **springdoc-openapi**. If you reach for SpringFox, stop — it is abandoned and incompatible with Spring Boot 3.

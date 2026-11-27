@@ -1,5 +1,7 @@
 # Java Generics & Wildcards Study Guide
 
+> **Next:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)
+
 ## Overview
 
 Generics let you write code that works with **any type** while staying **type-safe** at compile time. They power almost every modern Java API — `List<String>`, `Map<K, V>`, `Optional<T>` — and the whole Spring/JPA stack (`JpaRepository<User, Long>`, `ResponseEntity<UserDto>`).

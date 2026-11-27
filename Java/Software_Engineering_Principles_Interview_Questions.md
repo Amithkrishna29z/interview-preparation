@@ -1,5 +1,7 @@
 # Software Engineering Principles Interview Questions
 
+> **Next:** [Clean Architecture — Awareness Notes](Clean_Architecture_Study_Guide.md)
+
 > These questions appear in almost every junior developer interview.
 
 ---

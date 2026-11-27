@@ -1,5 +1,7 @@
 # Architecture Topics for Java Developers — Deferred
 
+> **Next:** [Software Architect Study Guide — Deferred](Software_Architect_Study_Guide.md)
+
 > **Scope note (junior job prep):** This was a 762-line survey of architecture topics (database scaling, caching, messaging, cloud, containers, reliability, observability). It **heavily overlaps material you already have**, so it's been reduced to a pointer to avoid redundancy. The full survey remains in git history.
 >
 > For the **junior-level awareness** of these topics, use the files that are kept / lightly stubbed:

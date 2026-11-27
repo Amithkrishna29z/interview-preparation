@@ -1,5 +1,7 @@
 # C# Delegates, Events & Functional C# (for Java Developers)
 
+> **Next:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)
+
 ## Overview
 
 This guide covers the **one big C# topic Java devs consistently underestimate**: delegates and events. In Java you pass behavior around with **functional interfaces** (`Runnable`, `Function<T,R>`, `Consumer<T>`) and lambdas. C# bakes the *same idea* into the language as a first-class type called a **delegate** — a type-safe "method pointer." On top of delegates, C# adds **events** (the built-in observer pattern) and the ready-made generic delegates **`Func<>`, `Action<>`, and `Predicate<>`**.

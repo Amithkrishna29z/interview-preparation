@@ -1,5 +1,7 @@
 # CSS Interview Study Guide
 
+> **Next:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)
+
 ## Overview
 
 CSS (Cascading Style Sheets) controls the visual presentation of HTML documents. This guide covers the fundamentals commonly tested in junior frontend interviews.

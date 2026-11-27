@@ -1,5 +1,7 @@
 # MySQL Interview Questions & Answers
 
+> **Next:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)
+
 ## MySQL Basics
 
 ### Q1: What is MySQL and why is it used?

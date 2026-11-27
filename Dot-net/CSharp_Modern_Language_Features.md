@@ -1,5 +1,7 @@
 # Modern C# Language Features, C# 8–12 (for Java Developers)
 
+> **Next:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)
+
 ## Overview
 
 Your other guides cover the *big* concepts (OOP, generics, async, LINQ). This guide fills the **"small syntax" gap** — the modern C# features (versions 8 through 12) that a Java dev has never seen and that show up in *every* real .NET 8 codebase and code review. None of these are hard individually, but stringing them together is what makes code look like **idiomatic modern C#** instead of "Java with different keywords."

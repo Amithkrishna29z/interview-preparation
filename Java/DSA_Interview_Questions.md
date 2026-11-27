@@ -1,5 +1,7 @@
 # Data Structures & Algorithms (DSA) Interview Questions
 
+> **Next:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)
+
 > **Goal**: Crack coding rounds in Java developer interviews with simple, clear explanations.
 
 ---

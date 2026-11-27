@@ -1,5 +1,7 @@
 # C# OOP and Type System (for Java Developers)
 
+> **Next:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)
+
 ## Overview
 
 This guide teaches C# object-oriented programming and its type system by **mapping every concept to the Java you already know**. If you can write a Java class, you can write a C# class — but C# has sharper rules in a few critical places that interviewers love to probe: methods are **not virtual by default** (the opposite of Java), C# has true **value types** (`struct`), C# generics are **reified** (no type erasure), and C# `record`/`enum`/interface features go beyond Java's.

@@ -1,5 +1,7 @@
 # Spring Security & JWT Interview Questions
 
+> **Next:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)
+
 > Security is always asked in Full Stack Java interviews. Master these concepts!
 
 ---

@@ -1,5 +1,7 @@
 # Distributed Systems Core Concepts — Awareness Notes
 
+> **Next:** [GoF Design Patterns — Java Interview Guide](GoF_Design_Patterns_Complete.md)
+
 > **Scope note (junior job prep):** Deep distributed-systems / system-design material is **deferred for later study**. This file is trimmed to a one-line-per-concept awareness list. The junior-level versions of these topics (load balancing, CAP theorem, caching, monolith-vs-microservices, message queues) are covered at the right depth in **`System_Design_Microservices_Interview_Questions.md`**, which is kept in full. The full distributed-systems deep-dive remains in git history for when you study system design.
 
 ---

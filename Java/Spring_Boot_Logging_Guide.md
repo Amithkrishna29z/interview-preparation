@@ -1,5 +1,7 @@
 # Spring Boot Logging with SLF4J + Logback & Actuator Basics
 
+> **Next:** [Maven Build Tool Guide (Spring Boot Focus)](Maven_Build_Tool_Guide.md)
+
 > **How to use this guide (junior dev):** The single most asked question here is **"How do you log in Spring Boot and why not use `System.out.println`?"** — start with [section 2](#2-the-logging-stack-slf4j--logback) and be able to explain SLF4J vs Logback out loud. After that, cover log levels and parameterized logging — you will use both every single day. Actuator health checks come up in every Kubernetes/cloud interview.
 
 ---

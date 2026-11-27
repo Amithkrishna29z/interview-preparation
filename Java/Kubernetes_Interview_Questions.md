@@ -1,5 +1,7 @@
 # Kubernetes — Awareness Notes
 
+> **Next:** [AWS Cloud — Awareness Notes](AWS_Cloud_Interview_Questions.md)
+
 > **Scope note (junior job prep):** Kubernetes is **container orchestration / infrastructure** — mostly a DevOps responsibility you won't operate as a junior developer, so it's **deferred for later study**. This file is trimmed to a short awareness section (enough to recognize the terms). The full deep-dive (architecture, RBAC, Helm, autoscaling, storage, rollouts, kubectl) remains in git history. **Docker** — which you *do* use day-to-day — is kept in full in `Docker_Concepts_Study_Guide.md` and `Git_Docker_DevOps_Interview_Questions.md`.
 
 ---

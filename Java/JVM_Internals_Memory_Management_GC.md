@@ -1,5 +1,7 @@
 # JVM Internals, Memory Management & Garbage Collection — Study Guide
 
+> **Next:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)
+
 ## Overview
 
 The JVM (Java Virtual Machine) is the engine that runs your Java program. Understanding how it loads classes, where it stores objects, and how it cleans up memory is a key differentiator in a Java backend interview.

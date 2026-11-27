@@ -1,5 +1,7 @@
 # Java Serialization Interview Questions & Study Guide
 
+> **Next:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)
+
 ## Overview
 
 Serialization is the process of converting a Java object into a format that can be **stored** (file/database) or **transmitted** (network), and later reconstructed. Two flavors matter for interviews:

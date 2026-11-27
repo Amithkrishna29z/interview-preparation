@@ -1,5 +1,7 @@
 # Spring Boot Practical Features Guide
 
+> **Next:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)
+
 ## Overview
 
 This guide covers the practical Spring Boot features a junior developer implements day-to-day and is most likely to be asked to code live in an interview. These aren't theory questions — interviewers write a blank controller and say "add pagination" or "make this endpoint upload a file."

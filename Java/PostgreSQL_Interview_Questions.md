@@ -1,5 +1,7 @@
 # PostgreSQL Interview Questions & Answers
 
+> **Next:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)
+
 ---
 
 ## Table of Contents

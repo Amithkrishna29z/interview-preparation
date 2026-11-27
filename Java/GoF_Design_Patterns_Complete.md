@@ -1,5 +1,7 @@
 # GoF Design Patterns — Java Interview Guide
 
+> **Next:** [Software Engineering Principles Interview Questions](Software_Engineering_Principles_Interview_Questions.md)
+
 The **8 most-asked patterns** for junior interviews — with full Java code, Spring usage, and interview Q&A: Singleton, Factory Method, Builder, Decorator, Proxy, Observer, Strategy, Template Method.
 
 > **Scope note (junior job prep):** The detailed code for the other 15 GoF patterns (advanced/less-asked) was trimmed — they remain as one-line awareness entries in the [Patterns Summary Table](#patterns-summary-table) below, which is all a junior needs. The full per-pattern code remains in git history.

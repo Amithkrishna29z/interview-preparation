@@ -1,5 +1,7 @@
 # Redis Interview Questions & Study Guide
 
+> **Next:** [SQL Advanced Window Functions & Query Optimization — Awareness Notes](SQL_Advanced_Window_Functions.md)
+
 ## Overview
 
 Redis (Remote Dictionary Server) is an in-memory key-value store used as a cache, message broker, and database. It is a common interview topic for backend roles, especially around caching strategies and system design.

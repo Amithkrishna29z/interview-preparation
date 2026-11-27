@@ -1,5 +1,7 @@
 # Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide
 
+> **Next:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)
+
 ## Overview
 
 If you come from Spring, two things will feel both familiar and slightly off when you move to ASP.NET Core:

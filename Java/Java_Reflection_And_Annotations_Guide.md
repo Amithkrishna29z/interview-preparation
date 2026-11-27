@@ -1,5 +1,7 @@
 # Java Annotations & Reflection — Interview Study Guide
 
+> **Next:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)
+
 ## Overview
 
 Annotations and Reflection are the "magic" behind almost every Java framework. Spring's `@Autowired`, JUnit's `@Test`, Jackson's JSON mapping, and Hibernate's `@Entity` all work because of **annotations** (metadata attached to code) combined with **reflection** (inspecting and manipulating code at runtime).

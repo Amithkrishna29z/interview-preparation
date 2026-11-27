@@ -1,5 +1,7 @@
 # Java Modern Features: Java 9 to Java 21 — Complete Interview Guide
 
+> **Next:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)
+
 ## Overview
 
 Java releases since Java 8 have transformed the language significantly. Java 17 and Java 21 are both Long-Term Support (LTS) releases — the current baseline for modern Java projects. This guide covers every major feature from Java 9 through Java 21 with code examples and interview Q&A.

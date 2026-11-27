@@ -1,5 +1,7 @@
 # JavaScript Interview Questions & Study Guide
 
+> **Next:** [TypeScript: From Beginner to Advanced](typescript.md)
+
 ## Overview
 
 JavaScript is the language of the web. This guide covers core JS fundamentals every frontend and full-stack developer is expected to know — from execution mechanics to modern ES6+ features.

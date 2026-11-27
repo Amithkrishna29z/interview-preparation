@@ -1,5 +1,7 @@
 # .NET / C# Junior Developer Interview Questions
 
+> **Next:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)
+
 ## Overview
 
 This guide is a large bank of real interview questions for **junior .NET/C# developer** roles, written for someone who already knows **Java**. Each answer is concise but complete, uses modern **C#/.NET 8+**, and includes **Java parallel** notes wherever a concept maps cleanly onto something you already know. Skim the Table of Contents, drill the categories you're weak on, and use the Cheat Sheet for last-minute review.

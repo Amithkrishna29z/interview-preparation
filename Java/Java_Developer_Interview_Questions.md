@@ -1,5 +1,7 @@
 # Java Developer Interview Questions & Answers
 
+> **Next:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)
+
 ## Overview
 
 45 questions covering Core Java, OOP, Collections, Exceptions, Threads, Strings, Java 8+, JVM internals, Design Patterns, coding problems, and best practices — scoped to what a junior developer needs to know.

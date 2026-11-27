@@ -1,5 +1,7 @@
 # Kafka & RabbitMQ Interview Questions & Study Guide
 
+> **Next:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)
+
 ## Overview
 
 Apache Kafka and RabbitMQ are the two most commonly asked message broker topics in backend interviews. Kafka is a distributed event streaming platform; RabbitMQ is a traditional message broker. Knowing both — and when to use which — is the core of these questions.

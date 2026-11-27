@@ -1,5 +1,7 @@
 # AWS Cloud — Awareness Notes
 
+> **Next:** [Terraform + AWS — Awareness Notes](TERRAFORM_AWS_STUDY_GUIDE.md)
+
 > **Scope note (junior job prep):** Deep AWS (IAM policies, VPC, CloudFormation, Lambda, ECS/EKS, cost optimization) is **cloud-engineering / DevOps territory deferred for later study** — a junior full-stack dev rarely needs more than awareness to get hired. This file is trimmed to a short "recognize the core services" section. The full AWS deep-dive remains in git history.
 
 ---

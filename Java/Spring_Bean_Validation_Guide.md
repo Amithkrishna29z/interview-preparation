@@ -1,5 +1,7 @@
 # Spring / Jakarta Bean Validation Interview Questions & Study Guide
 
+> **Next:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)
+
 ## Overview
 
 Bean Validation is how Spring Boot applications check that incoming data is valid **before** it reaches your business logic. It's one of the most practical topics in backend interviews because every real API has to reject bad input. Expect questions on built-in constraints, `@Valid` vs `@Validated`, handling validation errors cleanly, and writing custom validators.

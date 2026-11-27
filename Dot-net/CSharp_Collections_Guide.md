@@ -1,5 +1,7 @@
 # C# Collections — A Study Guide for Java Developers
 
+> **Next:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)
+
 ## Overview
 
 If you know the Java Collections Framework, you already understand 90% of C# collections — the concepts map almost one-to-one. The biggest differences are **naming** (`List<T>` instead of `ArrayList`, `Dictionary` instead of `HashMap`), **interfaces** (`IEnumerable<T>` is the root, not `Iterable`), and a few **C#-specific patterns** like `TryGetValue` and `yield return`.

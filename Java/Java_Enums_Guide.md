@@ -1,5 +1,7 @@
 # Java Enums Interview Questions & Study Guide
 
+> **Next:** [Java Streams & Lambdas Interview Questions & Study Guide](Java_Streams_And_Lambdas_Guide.md)
+
 ## Overview
 
 An **enum** (enumeration) is a special Java type representing a **fixed, compile-time set of constants** — like days of the week, order statuses, or payment methods. Enums are a backend interview favorite because they touch type safety, the singleton pattern, JPA persistence (`@Enumerated`), and JSON serialization.

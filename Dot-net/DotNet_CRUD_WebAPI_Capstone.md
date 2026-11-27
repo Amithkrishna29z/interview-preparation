@@ -1,5 +1,7 @@
 # Capstone: Build a Complete CRUD Web API (for Java Developers)
 
+> **Next:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)
+
 ## Overview
 
 Every other guide teaches a *piece*. This one **assembles them into one runnable project** — the single most valuable thing you can do before interviewing. You'll build a **Tasks API** (a to-do backend) from `dotnet new` to a running, tested, secured endpoint, combining: **ASP.NET Core + EF Core + DI + DTOs + validation + JWT auth + xUnit tests**.

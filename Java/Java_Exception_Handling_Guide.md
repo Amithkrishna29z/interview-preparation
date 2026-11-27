@@ -1,5 +1,7 @@
 # Java Exception Handling Interview Questions & Study Guide
 
+> **Next:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)
+
 ## Overview
 
 An **exception** is how Java signals that something went wrong while a program runs — a missing file, a bad network call, a `null` value, a divide-by-zero. Instead of crashing silently, Java "throws" an exception object and looks for code that can "catch" and handle it.

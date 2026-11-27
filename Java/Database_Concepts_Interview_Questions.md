@@ -1,5 +1,7 @@
 # Database Concepts Interview Questions & Answers
 
+> **Next:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)
+
 ## Overview
 
 Covers the core database concepts a junior developer needs: database types, ACID, normalization, SQL commands, joins, indexing, transactions, and security.

@@ -1,5 +1,7 @@
 # Java I/O and NIO Study Guide
 
+> **Next:** [Java Annotations & Reflection — Interview Study Guide](Java_Reflection_And_Annotations_Guide.md)
+
 ## Overview
 
 Almost every backend application reads and writes data: log files, config files, uploaded documents, network responses, CSV imports, and more. Java gives you two toolkits:

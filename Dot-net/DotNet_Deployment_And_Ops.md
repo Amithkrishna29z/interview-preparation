@@ -1,5 +1,7 @@
 # .NET Deployment & Production Ops (for Java Developers)
 
+> **Next:** [Microsoft SQL Server — A Study Guide for .NET Developers (Coming From Java/MySQL)](SQL_Server_Guide_For_DotNet.md)
+
 ## Overview
 
 The other guides get your code *written*; this one gets it *shipped and observable*. It covers the production concerns a junior .NET dev is expected to at least **recognize and discuss**: publishing, configuration & secrets across environments, structured logging, health checks, and containerizing with Docker. You've done all of this in Java (Spring profiles, Logback, actuator, Dockerized JARs) — here are the .NET equivalents.

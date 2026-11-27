@@ -1,5 +1,7 @@
 # Spring Boot DTOs & Entity↔DTO Mapping Guide
 
+> **Next:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)
+
 ## Overview
 
 DTOs (Data Transfer Objects) are plain Java objects used to carry data between layers of an application — most commonly between the service layer and the HTTP API. Every junior Spring Boot developer touches DTOs daily: you receive one in a `@RequestBody`, convert it to an entity to save, then convert the saved entity back to a DTO for the response. This guide covers the why, the how (manual, MapStruct, ModelMapper), modern approaches with records and Lombok, and the common mistakes that trip up juniors.

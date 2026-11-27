@@ -1,5 +1,7 @@
 # Software Architect Study Guide — Deferred
 
+> **Next:** [Backend Engineering Mastery Roadmap — Deferred](Backend_Engineering_Mastery_Roadmap.md)
+
 > **Scope note (junior job prep):** The software-architect role (high-level system design, distributed systems, cloud/data/security architecture, performance & scalability, ADRs) is a **senior/architect-level topic — well beyond what's needed to land a junior role**, so it's deferred for later study. The full guide remains in git history.
 
 For the **junior-relevant slice** of these topics (at awareness depth), use the files that are kept:

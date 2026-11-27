@@ -1,5 +1,7 @@
 # Embedded Tomcat in Spring Boot — Study Guide
 
+> **Next:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)
+
 ## Overview
 
 Every Spring Boot web app you run with `java -jar app.jar` starts a **web server inside itself** — almost always **Apache Tomcat**. Understanding Tomcat separates "I can write a controller" from "I understand how my HTTP request gets handled" — and interviewers probe the second part.

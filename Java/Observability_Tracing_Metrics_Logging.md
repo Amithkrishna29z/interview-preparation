@@ -1,5 +1,7 @@
 # Observability: Logs, Metrics & Traces — Awareness Notes
 
+> **Next:** [Vim & Nano — Survival Notes](Vim_Nano_Editor_Study_Guide.md)
+
 > **Scope note (junior job prep):** Deep observability (Micrometer, Prometheus, Grafana, Zipkin/Jaeger, OpenTelemetry, ELK/Loki, SLI/SLO/SLA, distributed tracing) is **deferred for later study** — it's an SRE/platform concern beyond junior scope. This file is trimmed to the three-pillars awareness. Practical **application logging** in Spring Boot is kept in **`Spring_Boot_Logging_Guide.md`**. The full deep-dive remains in git history.
 
 ---

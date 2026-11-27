@@ -1,5 +1,7 @@
 # equals() and hashCode() Contract — Interview Study Guide
 
+> **Next:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)
+
 ## Overview
 
 `equals()` and `hashCode()` are inherited by every class from `Object`. Getting them wrong is a classic Java bug — objects vanishing from a `HashSet`, duplicate keys in a `HashMap`, broken caches. It's a **guaranteed interview topic** because it tests whether you understand how hash collections work under the hood.

@@ -1,5 +1,7 @@
 # System Design & Microservices Interview Questions
 
+> **Next:** [Microservices: Saga, CQRS & Event Sourcing — Awareness Notes](Microservices_Saga_CQRS_EventSourcing.md)
+
 > Even for junior roles, interviewers ask basic system design and microservices concepts!
 
 ---

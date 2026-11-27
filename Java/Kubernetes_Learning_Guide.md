@@ -1,5 +1,7 @@
 # Kubernetes Learning Guide — Deferred
 
+> **Next:** [Kubernetes — Awareness Notes](Kubernetes_Interview_Questions.md)
+
 > **Scope note (junior job prep):** This was a hands-on "learn Kubernetes from zero to your first deployment in 4 weeks" guide. **Learning to operate Kubernetes is a multi-week investment to defer until *after* you've landed the job** — it isn't needed to get hired as a junior; awareness of the concepts is enough.
 >
 > - For the **K8s awareness** a junior interview might touch (what it is, Docker vs K8s, Pod / Deployment / Service / ConfigMap / Ingress), see **`Kubernetes_Interview_Questions.md`** (also trimmed to an awareness stub).

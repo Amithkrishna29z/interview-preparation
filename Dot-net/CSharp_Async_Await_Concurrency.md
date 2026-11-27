@@ -1,5 +1,7 @@
 # C# Async/Await & Concurrency — A Java Developer's Guide
 
+> **Next:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)
+
 ## Overview
 
 If you come from Java, you already understand threads, `ExecutorService`, `Future`, and `CompletableFuture`. C# concurrency covers the **same ideas** but the headline feature — `async`/`await` — is a *language-level* construct, not a library bolted on top. It looks like synchronous code, reads top-to-bottom, but doesn't block threads while waiting for I/O.

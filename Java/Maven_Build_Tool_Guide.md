@@ -1,5 +1,7 @@
 # Maven Build Tool Guide (Spring Boot Focus)
 
+> **Next:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)
+
 ## Overview
 
 Maven is a **build automation and dependency management** tool for Java projects. It handles compiling source code, running tests, packaging your application into a JAR/WAR, and pulling in third-party libraries — all driven by a single configuration file: `pom.xml`.

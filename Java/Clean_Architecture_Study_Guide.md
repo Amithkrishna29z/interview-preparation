@@ -1,5 +1,7 @@
 # Clean Architecture — Awareness Notes
 
+> **Next:** [Architecture Topics for Java Developers — Deferred](Architecture_Topics_For_Java_Developers.md)
+
 > **Scope note (junior job prep):** Clean Architecture (the four layers, Ports & Adapters / Hexagonal, DDD alignment, dependency inversion at the architecture level) is an **architectural-design topic that's more mid-senior — deferred for later study**. This file is trimmed to the core idea. **SOLID principles** (which underpin it) are kept in **`Software_Engineering_Principles_Interview_Questions.md`**. The full deep-dive remains in git history.
 
 ---

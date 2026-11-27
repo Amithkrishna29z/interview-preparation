@@ -1,5 +1,7 @@
 # Java Multithreading & Concurrency Interview Guide
 
+> **Next:** [Java Modern Features: Java 9 to Java 21 — Complete Interview Guide](Java_Modern_Features_9_to_21.md)
+
 ## Overview
 
 Concurrency is a heavily tested Java interview topic. This guide covers thread lifecycle, synchronization, the `java.util.concurrent` package, and common concurrency pitfalls — at a junior interview level.

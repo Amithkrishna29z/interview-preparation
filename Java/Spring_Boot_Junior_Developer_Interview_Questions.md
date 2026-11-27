@@ -1,5 +1,7 @@
 # Spring Boot Junior Developer Interview Questions & Answers
 
+> **Next:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)
+
 ## Table of Contents
 1. [Basic Concepts](#basic-concepts)
 2. [Core Annotations](#core-annotations)

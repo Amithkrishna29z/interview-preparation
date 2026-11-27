@@ -1,5 +1,7 @@
 # 🌐 Networking Concepts — Interview Questions
 
+> **Next:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)
+
 > 🎯 Essential networking knowledge for Full Stack Java Developer interviews!
 
 ---

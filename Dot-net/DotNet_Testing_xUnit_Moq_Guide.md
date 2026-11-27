@@ -1,5 +1,7 @@
 # .NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers
 
+> **Next:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)
+
 ## Overview
 
 If you already know **JUnit** and **Mockito**, you are 80% of the way to testing in .NET. The concepts are identical — arrange your data, run the code, assert the result, and mock the dependencies you don't want to hit. Only the *names* and a few *mechanics* change.

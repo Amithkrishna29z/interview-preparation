@@ -1,5 +1,7 @@
 # Microservices: Saga, CQRS & Event Sourcing — Awareness Notes
 
+> **Next:** [Distributed Systems Core Concepts — Awareness Notes](Distributed_Systems_Core_Concepts_Study_Guide.md)
+
 > **Scope note (junior job prep):** These are **advanced microservices patterns deferred for later study**. This file is trimmed to a one-line-per-concept awareness section — enough to recognize the terms in an interview. Junior-level microservices *awareness* (monolith vs microservices, API gateway, service discovery, circuit breaker) is in **`System_Design_Microservices_Interview_Questions.md`**. The full deep-dive remains in git history.
 
 ---

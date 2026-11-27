@@ -1,5 +1,7 @@
 # Java Testing — JUnit 5, Mockito & Spring Boot Test Guide
 
+> **Next:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)
+
 ## Overview
 
 Testing is asked in virtually every Java developer interview. You need to know JUnit 5 annotations, Mockito mocking, and Spring Boot's testing slice annotations. Interviewers often give you a service class and ask: "How would you write a unit test for this?"
