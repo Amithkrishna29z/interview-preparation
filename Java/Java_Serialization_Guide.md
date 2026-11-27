@@ -1,5 +1,6 @@
 # Java Serialization Interview Questions & Study Guide
 
+> **Previous:** [Java Annotations & Reflection — Interview Study Guide](Java_Reflection_And_Annotations_Guide.md)
 > **Next:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)
 
 ## Overview
@@ -565,4 +566,5 @@ StackOverflowError       → bidirectional recursion in JSON
 
 ---
 
+> **Previous:** [Java Annotations & Reflection — Interview Study Guide](Java_Reflection_And_Annotations_Guide.md)
 > **Next:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)

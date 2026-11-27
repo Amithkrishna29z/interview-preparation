@@ -1,5 +1,6 @@
 # C# LINQ Study Guide (for Java Devs Who Know Streams)
 
+> **Previous:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)
 > **Next:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)
 
 ## Overview
@@ -735,4 +736,5 @@ IQueryable  -> EF Core translates to SQL (keep it IQueryable, ToList() ONCE at t
 
 ---
 
+> **Previous:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)
 > **Next:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)

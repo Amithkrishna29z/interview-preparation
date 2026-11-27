@@ -1,5 +1,6 @@
 # JVM Internals, Memory Management & Garbage Collection — Study Guide
 
+> **Previous:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)
 > **Next:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)
 
 ## Overview
@@ -284,4 +285,5 @@ LEAK CAUSES: static collections, unclosed resources, underegistered listeners,
 
 ---
 
+> **Previous:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)
 > **Next:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)

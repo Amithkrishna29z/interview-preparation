@@ -1,5 +1,6 @@
 # JPA & Hibernate Interview Questions & Study Guide
 
+> **Previous:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)
 > **Next:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)
 
 ## Overview
@@ -708,4 +709,5 @@ HikariCP → default connection pool in Spring Boot
 
 ---
 
+> **Previous:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)
 > **Next:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)

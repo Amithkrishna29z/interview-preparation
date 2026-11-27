@@ -1,5 +1,7 @@
 # Microsoft SQL Server — A Study Guide for .NET Developers (Coming From Java/MySQL)
 
+> **Previous:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)
+
 ## Overview
 
 **Microsoft SQL Server** (often just "SQL Server" or "MSSQL") is Microsoft's flagship **relational database**. In the .NET world it is the *default, first-class* database — the same way MySQL or PostgreSQL is the go-to in the Java/open-source world. If you already know SQL (from your MySQL/PostgreSQL notes), you already know **90% of SQL Server**. What's left is: the **T-SQL dialect** (Microsoft's flavor of SQL), the **tooling** (SSMS, `sqlcmd`, Azure Data Studio), and — most importantly for a .NET job — **how a .NET app talks to it** (connection strings, ADO.NET, `SqlClient`, and EF Core's SQL Server provider).
@@ -628,3 +630,7 @@ GOLDEN RULES:
 *Pairs with the [Entity Framework Core Guide](Entity_Framework_Core_Guide.md) (the ORM on top of this) and reuses your Java SQL notes for the language-agnostic fundamentals. Part of the [.NET Roadmap](00_START_HERE_DotNet_Roadmap.md).*
 
 *Last Updated: 2026-07-14*
+
+---
+
+> **Previous:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)

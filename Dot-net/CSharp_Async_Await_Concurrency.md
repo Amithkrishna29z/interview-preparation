@@ -1,5 +1,6 @@
 # C# Async/Await & Concurrency — A Java Developer's Guide
 
+> **Previous:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)
 > **Next:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)
 
 ## Overview
@@ -692,4 +693,5 @@ BEST PRACTICES
 
 ---
 
+> **Previous:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)
 > **Next:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)

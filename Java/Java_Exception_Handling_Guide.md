@@ -1,5 +1,6 @@
 # Java Exception Handling Interview Questions & Study Guide
 
+> **Previous:** [Java Collections Framework – Internal Working](Java_Collections_Framework_Internal_Working.md)
 > **Next:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)
 
 ## Overview
@@ -458,4 +459,5 @@ DON'T: swallow (empty catch), return from finally, catch Throwable/Error
 
 ---
 
+> **Previous:** [Java Collections Framework – Internal Working](Java_Collections_Framework_Internal_Working.md)
 > **Next:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)

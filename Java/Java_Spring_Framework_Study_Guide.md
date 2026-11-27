@@ -1,5 +1,6 @@
 # Java Spring Framework – Complete Study Guide
 
+> **Previous:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)
 > **Next:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)
 
 ## Table of Contents
@@ -500,4 +501,5 @@ HTTP Request → DispatcherServlet → SecurityFilterChain
 
 ---
 
+> **Previous:** [Java Developer Interview Questions & Answers](Java_Developer_Interview_Questions.md)
 > **Next:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)

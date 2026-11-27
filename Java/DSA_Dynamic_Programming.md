@@ -1,5 +1,6 @@
 # Dynamic Programming — Interview Preparation Guide
 
+> **Previous:** [Data Structures & Algorithms (DSA) Interview Questions](DSA_Interview_Questions.md)
 > **Next:** [HR & Behavioral Interview Questions](HR_Behavioral_Interview_Questions.md)
 
 > **New to DP? Read this first.** DP is just **brute-force recursion + remembering answers you already computed**. If you can write a plain recursive solution, you're most of the way there. Focus on these five classics in order: **Fibonacci**, **Climbing Stairs**, **House Robber**, **Coin Change**, and **Longest Common Subsequence (LCS)**.
@@ -854,4 +855,5 @@ Space Optimization:
 
 ---
 
+> **Previous:** [Data Structures & Algorithms (DSA) Interview Questions](DSA_Interview_Questions.md)
 > **Next:** [HR & Behavioral Interview Questions](HR_Behavioral_Interview_Questions.md)

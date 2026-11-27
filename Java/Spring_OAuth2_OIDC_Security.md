@@ -1,5 +1,6 @@
 # Spring OAuth2, OIDC & Security — Awareness Notes
 
+> **Previous:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)
 > **Next:** [Java Testing — JUnit 5, Mockito & Spring Boot Test Guide](Java_Testing_JUnit_Mockito_Guide.md)
 
 > **Scope note (junior job prep):** Deep OAuth2/OIDC (grant-type internals, PKCE, Keycloak, building an Authorization Server, method-security internals, microservice token propagation, refresh-token rotation) is an **advanced topic deferred for later study**. This file is trimmed to a concept-awareness section. Your junior-level security essentials — JWT basics, authentication vs authorization, CORS/CSRF, BCrypt, `@PreAuthorize` — are covered in **`Spring_Security_JWT_Interview_Questions.md`**, which is kept in full. The deep deep-dive remains in git history for later.
@@ -48,4 +49,5 @@
 
 ---
 
+> **Previous:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)
 > **Next:** [Java Testing — JUnit 5, Mockito & Spring Boot Test Guide](Java_Testing_JUnit_Mockito_Guide.md)

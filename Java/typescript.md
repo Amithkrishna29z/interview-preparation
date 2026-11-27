@@ -1,5 +1,6 @@
 # TypeScript: From Beginner to Advanced
 
+> **Previous:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)
 > **Next:** [React.js Interview Preparation Guide](React_Interview_Questions.md)
 
 > A comprehensive guide covering core TypeScript concepts with practical examples.
@@ -462,4 +463,5 @@ type EventName<T extends string> = `on${Capitalize<T>}`;
 
 ---
 
+> **Previous:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)
 > **Next:** [React.js Interview Preparation Guide](React_Interview_Questions.md)

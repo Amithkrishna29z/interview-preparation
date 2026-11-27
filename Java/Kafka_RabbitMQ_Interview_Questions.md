@@ -1,5 +1,6 @@
 # Kafka & RabbitMQ Interview Questions & Study Guide
 
+> **Previous:** [Apache Kafka Interview Questions & Study Guide](Kafka_Interview_Questions.md)
 > **Next:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)
 
 ## Overview
@@ -476,4 +477,5 @@ Need request-reply / RPC?         → RabbitMQ
 
 ---
 
+> **Previous:** [Apache Kafka Interview Questions & Study Guide](Kafka_Interview_Questions.md)
 > **Next:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)

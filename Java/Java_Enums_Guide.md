@@ -1,5 +1,6 @@
 # Java Enums Interview Questions & Study Guide
 
+> **Previous:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)
 > **Next:** [Java Streams & Lambdas Interview Questions & Study Guide](Java_Streams_And_Lambdas_Guide.md)
 
 ## Overview
@@ -530,4 +531,5 @@ EFFECTIVE JAVA ITEMS TO NAME-DROP
 
 ---
 
+> **Previous:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)
 > **Next:** [Java Streams & Lambdas Interview Questions & Study Guide](Java_Streams_And_Lambdas_Guide.md)

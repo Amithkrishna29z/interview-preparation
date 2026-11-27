@@ -1,5 +1,6 @@
 # CSS Interview Study Guide
 
+> **Previous:** [HTML Interview Preparation Guide](HTML_Interview_Questions.md)
 > **Next:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)
 
 ## Overview
@@ -781,4 +782,5 @@ body { display: grid; grid-template-rows: auto 1fr auto; min-height: 100vh; }
 
 ---
 
+> **Previous:** [HTML Interview Preparation Guide](HTML_Interview_Questions.md)
 > **Next:** [JavaScript Interview Questions & Study Guide](JavaScript_Interview_Questions.md)

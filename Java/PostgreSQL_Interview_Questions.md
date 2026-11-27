@@ -1,5 +1,6 @@
 # PostgreSQL Interview Questions & Answers
 
+> **Previous:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)
 > **Next:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)
 
 ---
@@ -290,4 +291,5 @@ UPDATE table SET data = data || '{"new": "value"}'::jsonb;
 
 ---
 
+> **Previous:** [Database Concepts Interview Questions & Answers](Database_Concepts_Interview_Questions.md)
 > **Next:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)

@@ -1,5 +1,6 @@
 # .NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers
 
+> **Previous:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)
 > **Next:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)
 
 ## Overview
@@ -664,4 +665,5 @@ DON'T
 
 ---
 
+> **Previous:** [C# Exception Handling — A Guide for Java Developers](CSharp_Exception_Handling_Guide.md)
 > **Next:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)

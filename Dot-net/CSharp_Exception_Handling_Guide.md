@@ -1,5 +1,6 @@
 # C# Exception Handling — A Guide for Java Developers
 
+> **Previous:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)
 > **Next:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)
 
 ## Overview
@@ -718,4 +719,5 @@ ASP.NET CORE GLOBAL HANDLING (≈ Spring @ControllerAdvice)
 
 ---
 
+> **Previous:** [C# Async/Await & Concurrency — A Java Developer's Guide](CSharp_Async_Await_Concurrency.md)
 > **Next:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)

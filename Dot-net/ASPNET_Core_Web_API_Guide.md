@@ -1,5 +1,6 @@
 # ASP.NET Core Web API — A Spring Boot Developer's Guide
 
+> **Previous:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)
 > **Next:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)
 
 ## Overview
@@ -1040,4 +1041,5 @@ CORS / HTTPS / HEALTH
 
 ---
 
+> **Previous:** [.NET CLR, Memory & Garbage Collection — A Study Guide for Java Developers](DotNet_CLR_Memory_And_GC.md)
 > **Next:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)

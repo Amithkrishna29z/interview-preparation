@@ -1,5 +1,6 @@
 # Spring Boot Practical Features Guide
 
+> **Previous:** [Spring Boot DTOs & Entity↔DTO Mapping Guide](Spring_Boot_DTOs_And_Mapping_Guide.md)
 > **Next:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)
 
 ## Overview
@@ -537,4 +538,5 @@ Tip    : wrap send call in @Async so HTTP response is not blocked
 
 ---
 
+> **Previous:** [Spring Boot DTOs & Entity↔DTO Mapping Guide](Spring_Boot_DTOs_And_Mapping_Guide.md)
 > **Next:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)

@@ -1,5 +1,6 @@
 # Embedded Tomcat in Spring Boot — Study Guide
 
+> **Previous:** [Maven Build Tool Guide (Spring Boot Focus)](Maven_Build_Tool_Guide.md)
 > **Next:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)
 
 ## Overview
@@ -432,4 +433,5 @@ PACKAGE RENAME
 
 ---
 
+> **Previous:** [Maven Build Tool Guide (Spring Boot Focus)](Maven_Build_Tool_Guide.md)
 > **Next:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)

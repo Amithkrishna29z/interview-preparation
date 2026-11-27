@@ -1,5 +1,6 @@
 # .NET / C# Junior Developer Interview Questions
 
+> **Previous:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)
 > **Next:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)
 
 ## Overview
@@ -1312,4 +1313,5 @@ SOLID               : SRP, OCP, LSP, ISP, DIP — DI container enables DIP
 
 ---
 
+> **Previous:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)
 > **Next:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)

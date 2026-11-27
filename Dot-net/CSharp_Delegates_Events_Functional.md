@@ -1,5 +1,6 @@
 # C# Delegates, Events & Functional C# (for Java Developers)
 
+> **Previous:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)
 > **Next:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)
 
 ## Overview
@@ -453,4 +454,5 @@ GOLDEN RULES:
 
 ---
 
+> **Previous:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)
 > **Next:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)

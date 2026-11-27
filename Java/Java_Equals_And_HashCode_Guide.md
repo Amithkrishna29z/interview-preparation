@@ -1,5 +1,6 @@
 # equals() and hashCode() Contract — Interview Study Guide
 
+> **Previous:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)
 > **Next:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)
 
 ## Overview
@@ -438,4 +439,5 @@ Common mistakes:
 
 ---
 
+> **Previous:** [Java Generics & Wildcards Study Guide](Java_Generics_And_Wildcards_Guide.md)
 > **Next:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)

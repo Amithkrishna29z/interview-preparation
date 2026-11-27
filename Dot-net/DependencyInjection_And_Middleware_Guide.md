@@ -1,5 +1,6 @@
 # Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide
 
+> **Previous:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)
 > **Next:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)
 
 ## Overview
@@ -834,4 +835,5 @@ BACKGROUND WORK:
 
 ---
 
+> **Previous:** [Entity Framework Core — A Study Guide for JPA/Hibernate Developers](Entity_Framework_Core_Guide.md)
 > **Next:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)

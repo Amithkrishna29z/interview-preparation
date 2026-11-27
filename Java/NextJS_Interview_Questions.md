@@ -1,5 +1,6 @@
 # Next.js — Awareness Notes
 
+> **Previous:** [React.js Interview Preparation Guide](React_Interview_Questions.md)
 > **Next:** [Full-Stack Integration: Connecting React/Next.js to Spring Boot](Full_Stack_Integration_React_Spring_Boot_Guide.md)
 
 > **Scope note (junior job prep):** Next.js is a React meta-framework with its own server/SSR layer. For a **junior full-stack *Java* role**, the usual frontend is plain **React** (Vite/CRA) calling a **Spring Boot** API — Next.js's built-in backend would overlap Spring Boot, so it's **deferred unless a specific job posting asks for it**. Your core frontend (React, JavaScript, TypeScript, HTML, CSS) is kept in full. The deep Next.js guide remains in git history.
@@ -28,4 +29,5 @@
 
 ---
 
+> **Previous:** [React.js Interview Preparation Guide](React_Interview_Questions.md)
 > **Next:** [Full-Stack Integration: Connecting React/Next.js to Spring Boot](Full_Stack_Integration_React_Spring_Boot_Guide.md)

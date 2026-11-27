@@ -1,5 +1,6 @@
 # Modern C# Language Features, C# 8–12 (for Java Developers)
 
+> **Previous:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)
 > **Next:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)
 
 ## Overview
@@ -503,4 +504,5 @@ GOLDEN RULES:
 
 ---
 
+> **Previous:** [C# Delegates, Events & Functional C# (for Java Developers)](CSharp_Delegates_Events_Functional.md)
 > **Next:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)

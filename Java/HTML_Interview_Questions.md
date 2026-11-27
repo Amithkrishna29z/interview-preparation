@@ -1,5 +1,6 @@
 # HTML Interview Preparation Guide
 
+> **Previous:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)
 > **Next:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)
 
 > A guide covering core HTML concepts with code examples and interview tips for junior developers.
@@ -805,4 +806,5 @@ HTML ENTITIES
 
 ---
 
+> **Previous:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)
 > **Next:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)

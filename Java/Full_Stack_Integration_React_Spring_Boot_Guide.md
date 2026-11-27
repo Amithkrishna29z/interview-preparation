@@ -1,5 +1,6 @@
 # Full-Stack Integration: Connecting React/Next.js to Spring Boot
 
+> **Previous:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)
 > **Next:** [Git, Docker & DevOps Interview Questions](Git_Docker_DevOps_Interview_Questions.md)
 
 > **How to use this guide:** The highest-value topic for a junior full-stack role is the complete request lifecycle — from a React form submit through HTTP to a Spring Boot controller and back. Start with [CORS](#4-cors-the-most-common-full-stack-blocker) (the most common day-one bug), then [JWT on the frontend](#6-jwt-on-the-frontend), then [form validation round-trip](#7-form-handling--backend-validation-display). This guide assumes you already know React basics, JWT concepts, and Bean Validation — see `React_Interview_Questions.md`, `Spring_Security_JWT_Interview_Questions.md`, and `Spring_Bean_Validation_Guide.md` for those foundations.
@@ -596,4 +597,5 @@ COMMON GOTCHAS
 
 ---
 
+> **Previous:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)
 > **Next:** [Git, Docker & DevOps Interview Questions](Git_Docker_DevOps_Interview_Questions.md)

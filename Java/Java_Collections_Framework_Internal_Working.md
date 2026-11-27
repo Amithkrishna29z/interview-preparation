@@ -1,5 +1,6 @@
 # Java Collections Framework – Internal Working
 
+> **Previous:** [☕ Java Data Types — Complete Notes](Java_Data_Types_Notes.md)
 > **Next:** [Java Exception Handling Interview Questions & Study Guide](Java_Exception_Handling_Guide.md)
 
 > **How to use this guide (junior dev):** The single most asked question here is **"How does HashMap work internally?"** — start with [section 3.3](#33-hashmap-internal-structure-critical-for-interviews) and be able to explain it out loud. After that, the most common follow-ups are "ArrayList vs LinkedList" and "why must I override `equals()` and `hashCode()` together?". Everything else supports those three.
@@ -344,4 +345,5 @@ HashMap:     get/put/containsKey/remove=O(1) average, O(n) worst
 
 ---
 
+> **Previous:** [☕ Java Data Types — Complete Notes](Java_Data_Types_Notes.md)
 > **Next:** [Java Exception Handling Interview Questions & Study Guide](Java_Exception_Handling_Guide.md)

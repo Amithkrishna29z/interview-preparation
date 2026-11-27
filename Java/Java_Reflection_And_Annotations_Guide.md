@@ -1,5 +1,6 @@
 # Java Annotations & Reflection — Interview Study Guide
 
+> **Previous:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)
 > **Next:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)
 
 ## Overview
@@ -586,4 +587,5 @@ COMMON BUGS:
 
 ---
 
+> **Previous:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)
 > **Next:** [Java Serialization Interview Questions & Study Guide](Java_Serialization_Guide.md)

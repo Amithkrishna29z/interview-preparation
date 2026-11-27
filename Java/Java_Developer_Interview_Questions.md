@@ -1,5 +1,6 @@
 # Java Developer Interview Questions & Answers
 
+> **Previous:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)
 > **Next:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)
 
 ## Overview
@@ -1063,4 +1064,5 @@ Throwable
 
 ---
 
+> **Previous:** [JVM Internals, Memory Management & Garbage Collection — Study Guide](JVM_Internals_Memory_Management_GC.md)
 > **Next:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)

@@ -1,5 +1,6 @@
 # Database Schema Design Patterns — Full Stack Java Developer Interview Preparation
 
+> **Previous:** [Database Migrations: Flyway & Liquibase in Spring Boot](Database_Migrations_Flyway_Liquibase_Guide.md)
 > **Next:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)
 
 ## Overview
@@ -911,4 +912,5 @@ Legacy/simple random UUID needed?        → UUID v4 (avoid for clustered PK)
 
 ---
 
+> **Previous:** [Database Migrations: Flyway & Liquibase in Spring Boot](Database_Migrations_Flyway_Liquibase_Guide.md)
 > **Next:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)

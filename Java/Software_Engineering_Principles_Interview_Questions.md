@@ -1,5 +1,6 @@
 # Software Engineering Principles Interview Questions
 
+> **Previous:** [GoF Design Patterns — Java Interview Guide](GoF_Design_Patterns_Complete.md)
 > **Next:** [Clean Architecture — Awareness Notes](Clean_Architecture_Study_Guide.md)
 
 > These questions appear in almost every junior developer interview.
@@ -571,4 +572,5 @@ class UserControllerTest {
 
 ---
 
+> **Previous:** [GoF Design Patterns — Java Interview Guide](GoF_Design_Patterns_Complete.md)
 > **Next:** [Clean Architecture — Awareness Notes](Clean_Architecture_Study_Guide.md)

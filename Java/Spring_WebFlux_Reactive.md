@@ -1,5 +1,6 @@
 # Spring WebFlux & Reactive Programming — Awareness Notes
 
+> **Previous:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)
 > **Next:** [System Design & Microservices Interview Questions](System_Design_Microservices_Interview_Questions.md)
 
 > **Scope note (junior job prep):** Reactive programming is an **advanced topic deferred for later study**. This file has been trimmed to a short awareness section — enough to not be blindsided in an interview. The full deep-dive (Mono/Flux operators, backpressure, Schedulers, R2DBC, reactive security/testing, hot/cold publishers) was removed to keep the study set focused on junior full-stack essentials. For day-to-day junior work, you'll almost always use **Spring MVC**, not WebFlux.
@@ -36,4 +37,5 @@
 
 ---
 
+> **Previous:** [Spring Cloud Microservices — Awareness Notes](Spring_Cloud_Microservices_Guide.md)
 > **Next:** [System Design & Microservices Interview Questions](System_Design_Microservices_Interview_Questions.md)

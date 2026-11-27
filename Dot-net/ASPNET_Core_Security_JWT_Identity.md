@@ -1,5 +1,6 @@
 # ASP.NET Core Security: JWT, Identity & Authorization
 
+> **Previous:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)
 > **Next:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)
 
 ## Overview
@@ -913,4 +914,5 @@ SPRING -> ASP.NET QUICK MAP
 
 ---
 
+> **Previous:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)
 > **Next:** [.NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers](DotNet_Testing_xUnit_Moq_Guide.md)

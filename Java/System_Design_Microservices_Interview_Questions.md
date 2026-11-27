@@ -1,5 +1,6 @@
 # System Design & Microservices Interview Questions
 
+> **Previous:** [Spring WebFlux & Reactive Programming — Awareness Notes](Spring_WebFlux_Reactive.md)
 > **Next:** [Microservices: Saga, CQRS & Event Sourcing — Awareness Notes](Microservices_Saga_CQRS_EventSourcing.md)
 
 > Even for junior roles, interviewers ask basic system design and microservices concepts!
@@ -386,4 +387,5 @@ public class EmailService {
 
 ---
 
+> **Previous:** [Spring WebFlux & Reactive Programming — Awareness Notes](Spring_WebFlux_Reactive.md)
 > **Next:** [Microservices: Saga, CQRS & Event Sourcing — Awareness Notes](Microservices_Saga_CQRS_EventSourcing.md)

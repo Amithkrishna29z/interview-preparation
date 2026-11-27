@@ -1,5 +1,6 @@
 # Kubernetes Learning Guide — Deferred
 
+> **Previous:** [CI/CD Pipelines — Awareness Notes](CI_CD_Pipelines_Deep_Dive.md)
 > **Next:** [Kubernetes — Awareness Notes](Kubernetes_Interview_Questions.md)
 
 > **Scope note (junior job prep):** This was a hands-on "learn Kubernetes from zero to your first deployment in 4 weeks" guide. **Learning to operate Kubernetes is a multi-week investment to defer until *after* you've landed the job** — it isn't needed to get hired as a junior; awareness of the concepts is enough.
@@ -15,4 +16,5 @@ Focus your prep time on Java, Spring Boot, SQL, REST, testing, Git, and Docker b
 
 ---
 
+> **Previous:** [CI/CD Pipelines — Awareness Notes](CI_CD_Pipelines_Deep_Dive.md)
 > **Next:** [Kubernetes — Awareness Notes](Kubernetes_Interview_Questions.md)

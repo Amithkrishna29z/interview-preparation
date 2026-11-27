@@ -1,5 +1,6 @@
 # REST API & HTTP Concepts Interview Questions
 
+> **Previous:** [Database Schema Design Patterns — Full Stack Java Developer Interview Preparation](Database_Schema_Design_Patterns.md)
 > **Next:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)
 
 > Every full-stack Java developer must know REST API design inside out!
@@ -422,4 +423,5 @@ GET    /api/users/{id}/orders → get user's orders
 
 ---
 
+> **Previous:** [Database Schema Design Patterns — Full Stack Java Developer Interview Preparation](Database_Schema_Design_Patterns.md)
 > **Next:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)

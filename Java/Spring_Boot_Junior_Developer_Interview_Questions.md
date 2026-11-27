@@ -1,5 +1,6 @@
 # Spring Boot Junior Developer Interview Questions & Answers
 
+> **Previous:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)
 > **Next:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)
 
 ## Table of Contents
@@ -770,4 +771,5 @@ logging.file.name=application.log
 
 ---
 
+> **Previous:** [Java Spring Framework – Complete Study Guide](Java_Spring_Framework_Study_Guide.md)
 > **Next:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)

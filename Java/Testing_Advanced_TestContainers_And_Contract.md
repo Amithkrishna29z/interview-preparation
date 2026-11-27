@@ -1,5 +1,6 @@
 # Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes
 
+> **Previous:** [Java Testing — JUnit 5, Mockito & Spring Boot Test Guide](Java_Testing_JUnit_Mockito_Guide.md)
 > **Next:** [HTML Interview Preparation Guide](HTML_Interview_Questions.md)
 
 > **Scope note (junior job prep):** Advanced testing tools (TestContainers, Pact contract testing, WireMock, REST Assured, Cucumber BDD) are **deferred for later study**. Your junior-level testing essentials — JUnit 5, Mockito, the Spring Boot test slices (`@WebMvcTest`, `@DataJpaTest`, `@SpringBootTest`), AssertJ, parameterized tests, and TDD — are kept in full in **`Java_Testing_JUnit_Mockito_Guide.md`**. The full advanced-testing deep-dive remains in git history.
@@ -22,4 +23,5 @@
 
 ---
 
+> **Previous:** [Java Testing — JUnit 5, Mockito & Spring Boot Test Guide](Java_Testing_JUnit_Mockito_Guide.md)
 > **Next:** [HTML Interview Preparation Guide](HTML_Interview_Questions.md)

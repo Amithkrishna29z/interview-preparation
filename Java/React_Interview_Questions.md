@@ -1,5 +1,6 @@
 # React.js Interview Preparation Guide
 
+> **Previous:** [TypeScript: From Beginner to Advanced](typescript.md)
 > **Next:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)
 
 > A guide covering React concepts for junior developers, with code examples and interview tips.
@@ -959,4 +960,5 @@ Good luck with your job search!
 
 ---
 
+> **Previous:** [TypeScript: From Beginner to Advanced](typescript.md)
 > **Next:** [Next.js — Awareness Notes](NextJS_Interview_Questions.md)

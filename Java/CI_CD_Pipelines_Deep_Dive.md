@@ -1,5 +1,6 @@
 # CI/CD Pipelines — Awareness Notes
 
+> **Previous:** [DevOps Core Concepts — Awareness Notes](DevOps_Core_Concepts.md)
 > **Next:** [Kubernetes Learning Guide — Deferred](Kubernetes_Learning_Guide.md)
 
 > **Scope note (junior job prep):** The deep CI/CD pipeline engineering (pipeline stages, deployment strategies, secrets management, runners, multi-environment promotion) is **deferred for later study**. This file is trimmed to the core definitions. The junior-level CI/CD basics with a working **GitHub Actions** example are kept in **`Git_Docker_DevOps_Interview_Questions.md`**. The full deep-dive remains in git history.
@@ -28,4 +29,5 @@ A typical pipeline: **checkout → build → unit tests → package (e.g., Docke
 
 ---
 
+> **Previous:** [DevOps Core Concepts — Awareness Notes](DevOps_Core_Concepts.md)
 > **Next:** [Kubernetes Learning Guide — Deferred](Kubernetes_Learning_Guide.md)

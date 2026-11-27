@@ -1,5 +1,6 @@
 # Backend Engineering Mastery Roadmap — Deferred
 
+> **Previous:** [Software Architect Study Guide — Deferred](Software_Architect_Study_Guide.md)
 > **Next:** [World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)](World_Class_Software_Engineer_Roadmap.md)
 
 > **Scope note (junior job prep):** This roadmap's phases run through PostgreSQL internals, Kafka/event-driven systems, System Design (HLD/LLD), Docker/Kubernetes, AWS, distributed-systems consensus, and AI agents — overwhelmingly **advanced material to study after you're hired**. The full roadmap remains in git history.
@@ -17,4 +18,5 @@ For the **immediate junior path**, use:
 
 ---
 
+> **Previous:** [Software Architect Study Guide — Deferred](Software_Architect_Study_Guide.md)
 > **Next:** [World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)](World_Class_Software_Engineer_Roadmap.md)

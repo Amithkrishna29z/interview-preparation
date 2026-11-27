@@ -1,5 +1,6 @@
 # 🌐 Networking Concepts — Interview Questions
 
+> **Previous:** [Networking Concepts for Cloud & DevOps — Deferred](Networking_Concepts_Cloud_DevOps.md)
 > **Next:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)
 
 > 🎯 Essential networking knowledge for Full Stack Java Developer interviews!
@@ -408,4 +409,5 @@ WebSocket = Persistent, full-duplex, real-time connection
 
 ---
 
+> **Previous:** [Networking Concepts for Cloud & DevOps — Deferred](Networking_Concepts_Cloud_DevOps.md)
 > **Next:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)

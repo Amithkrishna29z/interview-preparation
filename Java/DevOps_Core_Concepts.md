@@ -1,5 +1,6 @@
 # DevOps Core Concepts — Awareness Notes
 
+> **Previous:** [Docker Concepts - Interview Preparation Study Guide](Docker_Concepts_Study_Guide.md)
 > **Next:** [CI/CD Pipelines — Awareness Notes](CI_CD_Pipelines_Deep_Dive.md)
 
 > **Scope note (junior job prep):** DevOps as a discipline (Infrastructure as Code, configuration management, container orchestration, SRE, DevSecOps, artifact management, observability) is largely a **platform/ops role deferred for later study**. This file is trimmed to a short awareness section. The junior-practical pieces you actually use — **Git workflows, Docker, and CI/CD basics** — are kept in **`Git_Docker_DevOps_Interview_Questions.md`**. The full DevOps survey remains in git history.
@@ -29,4 +30,5 @@ DevOps is a **culture + set of practices** that unites development and operation
 
 ---
 
+> **Previous:** [Docker Concepts - Interview Preparation Study Guide](Docker_Concepts_Study_Guide.md)
 > **Next:** [CI/CD Pipelines — Awareness Notes](CI_CD_Pipelines_Deep_Dive.md)

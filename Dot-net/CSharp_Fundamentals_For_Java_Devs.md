@@ -1,5 +1,6 @@
 # C# Fundamentals for Java Developers
 
+> **Previous:** [🚀 .NET Study Roadmap for Java Developers — START HERE](00_START_HERE_DotNet_Roadmap.md)
 > **Next:** [C# OOP and Type System (for Java Developers)](CSharp_OOP_And_Type_System.md)
 
 ## Overview
@@ -700,4 +701,5 @@ CONSOLE
 
 ---
 
+> **Previous:** [🚀 .NET Study Roadmap for Java Developers — START HERE](00_START_HERE_DotNet_Roadmap.md)
 > **Next:** [C# OOP and Type System (for Java Developers)](CSharp_OOP_And_Type_System.md)

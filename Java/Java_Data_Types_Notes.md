@@ -1,5 +1,6 @@
 # ☕ Java Data Types — Complete Notes
 
+> **Previous:** [Full-Stack Spring Boot Developer — Roadmap & Index](Full_Stack_Spring_Boot_Developer_Roadmap.md)
 > **Next:** [Java Collections Framework – Internal Working](Java_Collections_Framework_Internal_Working.md)
 
 > 🎯 Everything you need to know about Java data types for interviews!
@@ -362,4 +363,5 @@ String ↔ int:
 
 ---
 
+> **Previous:** [Full-Stack Spring Boot Developer — Roadmap & Index](Full_Stack_Spring_Boot_Developer_Roadmap.md)
 > **Next:** [Java Collections Framework – Internal Working](Java_Collections_Framework_Internal_Working.md)

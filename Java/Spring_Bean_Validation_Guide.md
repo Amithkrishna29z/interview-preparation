@@ -1,5 +1,6 @@
 # Spring / Jakarta Bean Validation Interview Questions & Study Guide
 
+> **Previous:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)
 > **Next:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)
 
 ## Overview
@@ -654,4 +655,5 @@ TOP PITFALLS:
 
 ---
 
+> **Previous:** [Spring AOP and Bean Lifecycle — Complete Interview Guide](Spring_AOP_And_Bean_Lifecycle.md)
 > **Next:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)

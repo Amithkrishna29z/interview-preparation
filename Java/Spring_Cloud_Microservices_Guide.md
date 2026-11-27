@@ -1,5 +1,6 @@
 # Spring Cloud Microservices — Awareness Notes
 
+> **Previous:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)
 > **Next:** [Spring WebFlux & Reactive Programming — Awareness Notes](Spring_WebFlux_Reactive.md)
 
 > **Scope note (junior job prep):** Spring Cloud tooling (Eureka, Gateway, Config Server, Resilience4j) is **microservices infrastructure a junior rarely builds — deferred for later study**. Most junior Spring jobs are single-service apps. The junior-level microservices *awareness* (what an API gateway / service discovery / circuit breaker is, monolith vs microservices) is kept in **`System_Design_Microservices_Interview_Questions.md`**. The full Spring Cloud component guide remains in git history.
@@ -34,4 +35,5 @@ public interface OrderClient {
 
 ---
 
+> **Previous:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)
 > **Next:** [Spring WebFlux & Reactive Programming — Awareness Notes](Spring_WebFlux_Reactive.md)

@@ -1,5 +1,6 @@
 # World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)
 
+> **Previous:** [Backend Engineering Mastery Roadmap — Deferred](Backend_Engineering_Mastery_Roadmap.md)
 > **Next:** [Data Structures & Algorithms (DSA) Interview Questions](DSA_Interview_Questions.md)
 
 > **Scope note (junior job prep):** This was a long-term *mastery* roadmap (phased over months/years through systems, scale, and distributed design). That's exactly the "study later, after you're hired" material. The full roadmap remains in git history. For the **immediate junior path**, follow **`Full_Stack_Spring_Boot_Developer_Roadmap.md`** plus the individual topic guides (Java, Spring Boot, JPA, SQL, REST, testing, Git). Below is just the junior foundation checklist to self-assess.
@@ -38,4 +39,5 @@
 
 ---
 
+> **Previous:** [Backend Engineering Mastery Roadmap — Deferred](Backend_Engineering_Mastery_Roadmap.md)
 > **Next:** [Data Structures & Algorithms (DSA) Interview Questions](DSA_Interview_Questions.md)

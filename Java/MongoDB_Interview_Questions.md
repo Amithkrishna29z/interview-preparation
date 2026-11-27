@@ -1,5 +1,6 @@
 # MongoDB Interview Questions & Answers
 
+> **Previous:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)
 > **Next:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)
 
 ## MongoDB Basics
@@ -426,4 +427,5 @@ try {
 
 ---
 
+> **Previous:** [MySQL Interview Questions & Answers](MySQL_Interview_Questions.md)
 > **Next:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)

@@ -1,5 +1,6 @@
 # .NET Testing with xUnit, Moq & FluentAssertions — A Guide for Java Developers
 
+> **Previous:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)
 > **Next:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)
 
 ## Overview
@@ -931,4 +932,5 @@ RULES:   one concept/test · no logic in tests · deterministic · fast · isola
 
 ---
 
+> **Previous:** [ASP.NET Core Security: JWT, Identity & Authorization](ASPNET_Core_Security_JWT_Identity.md)
 > **Next:** [.NET / C# Junior Developer Interview Questions](DotNet_Junior_Interview_Questions.md)

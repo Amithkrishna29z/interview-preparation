@@ -1,5 +1,6 @@
 # Redis Interview Questions & Study Guide
 
+> **Previous:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)
 > **Next:** [SQL Advanced Window Functions & Query Optimization — Awareness Notes](SQL_Advanced_Window_Functions.md)
 
 ## Overview
@@ -494,4 +495,5 @@ Redis vs Memcached: Redis wins on data structures, persistence, pub/sub, cluster
 
 ---
 
+> **Previous:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)
 > **Next:** [SQL Advanced Window Functions & Query Optimization — Awareness Notes](SQL_Advanced_Window_Functions.md)

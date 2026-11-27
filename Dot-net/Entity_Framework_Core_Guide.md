@@ -1,5 +1,6 @@
 # Entity Framework Core — A Study Guide for JPA/Hibernate Developers
 
+> **Previous:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)
 > **Next:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)
 
 ## Overview
@@ -1057,4 +1058,5 @@ SEEDING
 
 ---
 
+> **Previous:** [ASP.NET Core Web API — A Spring Boot Developer's Guide](ASPNET_Core_Web_API_Guide.md)
 > **Next:** [Dependency Injection & Middleware in ASP.NET Core — A Spring Developer's Guide](DependencyInjection_And_Middleware_Guide.md)

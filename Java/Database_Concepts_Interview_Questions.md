@@ -1,5 +1,6 @@
 # Database Concepts Interview Questions & Answers
 
+> **Previous:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)
 > **Next:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)
 
 ## Overview
@@ -493,4 +494,5 @@ CREATE INDEX idx_composite ON table(col1, col2);
 
 ---
 
+> **Previous:** [JPA & Hibernate Interview Questions & Study Guide](JPA_Hibernate_Interview_Questions.md)
 > **Next:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)

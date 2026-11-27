@@ -1,5 +1,6 @@
 # Vim & Nano — Survival Notes
 
+> **Previous:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)
 > **Next:** [Apache Kafka Interview Questions & Study Guide](Kafka_Interview_Questions.md)
 
 > **Scope note (junior job prep):** Editor mastery isn't an interview topic — but you may need to edit a config/log file over SSH on a server. This file is trimmed to **survival essentials**. The full guide (all Vim modes, `.vimrc` config, multi-file editing, advanced motions) remains in git history.
@@ -54,4 +55,5 @@ u                  # undo          Ctrl+r  redo
 
 ---
 
+> **Previous:** [Observability: Logs, Metrics & Traces — Awareness Notes](Observability_Tracing_Metrics_Logging.md)
 > **Next:** [Apache Kafka Interview Questions & Study Guide](Kafka_Interview_Questions.md)

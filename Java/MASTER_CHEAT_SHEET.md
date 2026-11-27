@@ -1,5 +1,7 @@
 # Full Stack Junior Java Developer — Interview Master Cheat Sheet
 
+> **Previous:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)
+
 > Quick revision before your interview. Read this the night before!
 
 ---
@@ -393,3 +395,7 @@ Round 4: HR — behavioral (STAR) + salary
 ---
 
 *Last Updated: 2026-06-18*
+
+---
+
+> **Previous:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)

@@ -1,5 +1,6 @@
 # MySQL Interview Questions & Answers
 
+> **Previous:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)
 > **Next:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)
 
 ## MySQL Basics
@@ -451,4 +452,5 @@ mysqldump -u root -p database > backup.sql
 
 ---
 
+> **Previous:** [PostgreSQL Interview Questions & Answers](PostgreSQL_Interview_Questions.md)
 > **Next:** [MongoDB Interview Questions & Answers](MongoDB_Interview_Questions.md)

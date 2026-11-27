@@ -1,5 +1,6 @@
 # Maven Build Tool Guide (Spring Boot Focus)
 
+> **Previous:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)
 > **Next:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)
 
 ## Overview
@@ -390,4 +391,5 @@ compileOnly     ≈ provided
 
 ---
 
+> **Previous:** [Spring Boot Logging with SLF4J + Logback & Actuator Basics](Spring_Boot_Logging_Guide.md)
 > **Next:** [Embedded Tomcat in Spring Boot — Study Guide](Tomcat_In_Spring_Boot_Guide.md)

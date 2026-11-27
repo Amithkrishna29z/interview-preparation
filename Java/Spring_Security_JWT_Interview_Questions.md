@@ -1,5 +1,6 @@
 # Spring Security & JWT Interview Questions
 
+> **Previous:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)
 > **Next:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)
 
 > Security is always asked in Full Stack Java interviews. Master these concepts!
@@ -419,4 +420,5 @@ BCrypt properties: each hash is unique (salt included), same password produces d
 
 ---
 
+> **Previous:** [Spring Boot API Documentation with springdoc-openapi / Swagger UI](Spring_Boot_API_Documentation_Swagger_Guide.md)
 > **Next:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)

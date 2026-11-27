@@ -1,5 +1,6 @@
 # JavaScript Interview Questions & Study Guide
 
+> **Previous:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)
 > **Next:** [TypeScript: From Beginner to Advanced](typescript.md)
 
 ## Overview
@@ -638,4 +639,5 @@ new keyword: {} → set __proto__ → run constructor → return object
 
 ---
 
+> **Previous:** [CSS Interview Study Guide](CSS_Interview_Study_Guide.md)
 > **Next:** [TypeScript: From Beginner to Advanced](typescript.md)

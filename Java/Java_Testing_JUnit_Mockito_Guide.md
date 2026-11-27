@@ -1,5 +1,6 @@
 # Java Testing — JUnit 5, Mockito & Spring Boot Test Guide
 
+> **Previous:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)
 > **Next:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)
 
 ## Overview
@@ -525,4 +526,5 @@ TDD: RED (failing test) → GREEN (minimum code) → REFACTOR
 
 ---
 
+> **Previous:** [Spring OAuth2, OIDC & Security — Awareness Notes](Spring_OAuth2_OIDC_Security.md)
 > **Next:** [Advanced Testing: TestContainers, Contract Testing & Integration — Awareness Notes](Testing_Advanced_TestContainers_And_Contract.md)

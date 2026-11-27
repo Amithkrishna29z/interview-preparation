@@ -1,5 +1,6 @@
 # Apache Kafka Interview Questions & Study Guide
 
+> **Previous:** [Vim & Nano — Survival Notes](Vim_Nano_Editor_Study_Guide.md)
 > **Next:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)
 
 ## Overview
@@ -479,4 +480,5 @@ DLT (Dead Letter Topic) → messages that fail after all retries
 
 ---
 
+> **Previous:** [Vim & Nano — Survival Notes](Vim_Nano_Editor_Study_Guide.md)
 > **Next:** [Kafka & RabbitMQ Interview Questions & Study Guide](Kafka_RabbitMQ_Interview_Questions.md)

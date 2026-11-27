@@ -1,5 +1,6 @@
 # Networking Concepts for Cloud & DevOps — Deferred
 
+> **Previous:** [Terraform + AWS — Awareness Notes](TERRAFORM_AWS_STUDY_GUIDE.md)
 > **Next:** [🌐 Networking Concepts — Interview Questions](Networking_Interview_Questions.md)
 
 > **Scope note (junior job prep):** This file overlapped the general networking guide and added **cloud/DevOps-specific networking** (VPC, VPN/private connectivity, Kubernetes networking, service mesh) that is **deferred for later study**.
@@ -15,4 +16,5 @@
 
 ---
 
+> **Previous:** [Terraform + AWS — Awareness Notes](TERRAFORM_AWS_STUDY_GUIDE.md)
 > **Next:** [🌐 Networking Concepts — Interview Questions](Networking_Interview_Questions.md)

@@ -1,5 +1,6 @@
 # C# OOP and Type System (for Java Developers)
 
+> **Previous:** [C# Fundamentals for Java Developers](CSharp_Fundamentals_For_Java_Devs.md)
 > **Next:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)
 
 ## Overview
@@ -854,4 +855,5 @@ REMEMBER (Java vs C#)
 
 ---
 
+> **Previous:** [C# Fundamentals for Java Developers](CSharp_Fundamentals_For_Java_Devs.md)
 > **Next:** [C# Collections — A Study Guide for Java Developers](CSharp_Collections_Guide.md)

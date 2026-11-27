@@ -1,5 +1,6 @@
 # HR & Behavioral Interview Questions
 
+> **Previous:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)
 > **Next:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)
 
 > Technical skills get you the interview — soft skills get you the job. Prepare these answers!
@@ -314,4 +315,5 @@ I'm excited about this opportunity because [company-specific reason]."
 
 ---
 
+> **Previous:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)
 > **Next:** [Project Presentation Walkthrough Guide](Project_Presentation_Walkthrough_Guide.md)

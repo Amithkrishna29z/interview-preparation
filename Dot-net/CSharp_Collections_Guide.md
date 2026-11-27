@@ -1,5 +1,6 @@
 # C# Collections — A Study Guide for Java Developers
 
+> **Previous:** [C# OOP and Type System (for Java Developers)](CSharp_OOP_And_Type_System.md)
 > **Next:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)
 
 ## Overview
@@ -642,4 +643,5 @@ COLLECTION EXPRESSIONS (C# 12)
 
 ---
 
+> **Previous:** [C# OOP and Type System (for Java Developers)](CSharp_OOP_And_Type_System.md)
 > **Next:** [C# LINQ Study Guide (for Java Devs Who Know Streams)](CSharp_LINQ_Guide.md)

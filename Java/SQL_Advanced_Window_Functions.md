@@ -1,5 +1,6 @@
 # SQL Advanced Window Functions & Query Optimization — Awareness Notes
 
+> **Previous:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)
 > **Next:** [Database Migrations: Flyway & Liquibase in Spring Boot](Database_Migrations_Flyway_Liquibase_Guide.md)
 
 > **Scope note (junior job prep):** Advanced SQL (window functions, frame specs, recursive CTEs, LATERAL joins, advanced aggregation) is **deferred for later study**. This file is trimmed to a short awareness section. Your junior-level SQL essentials — CRUD, joins, aggregates/GROUP BY, subqueries, `EXPLAIN`, indexing, transactions, JSON — are covered in **`Database_Concepts_Interview_Questions.md`**, **`PostgreSQL_Interview_Questions.md`**, and **`MySQL_Interview_Questions.md`**, which are kept. The full advanced-SQL deep-dive remains in git history.
@@ -32,4 +33,5 @@ FROM employees;
 
 ---
 
+> **Previous:** [Redis Interview Questions & Study Guide](Redis_Interview_Questions.md)
 > **Next:** [Database Migrations: Flyway & Liquibase in Spring Boot](Database_Migrations_Flyway_Liquibase_Guide.md)

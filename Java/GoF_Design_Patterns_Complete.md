@@ -1,5 +1,6 @@
 # GoF Design Patterns — Java Interview Guide
 
+> **Previous:** [Distributed Systems Core Concepts — Awareness Notes](Distributed_Systems_Core_Concepts_Study_Guide.md)
 > **Next:** [Software Engineering Principles Interview Questions](Software_Engineering_Principles_Interview_Questions.md)
 
 The **8 most-asked patterns** for junior interviews — with full Java code, Spring usage, and interview Q&A: Singleton, Factory Method, Builder, Decorator, Proxy, Observer, Strategy, Template Method.
@@ -377,4 +378,5 @@ BEHAVIORAL — how objects talk and behave
 
 ---
 
+> **Previous:** [Distributed Systems Core Concepts — Awareness Notes](Distributed_Systems_Core_Concepts_Study_Guide.md)
 > **Next:** [Software Engineering Principles Interview Questions](Software_Engineering_Principles_Interview_Questions.md)

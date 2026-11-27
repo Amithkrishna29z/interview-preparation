@@ -1,5 +1,6 @@
 # Java Modern Features: Java 9 to Java 21 — Complete Interview Guide
 
+> **Previous:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)
 > **Next:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)
 
 ## Overview
@@ -626,4 +627,5 @@ Sequenced colls.   → consistent getFirst()/getLast()/reversed() everywhere
 
 ---
 
+> **Previous:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)
 > **Next:** [Java I/O and NIO Study Guide](Java_IO_And_NIO_Guide.md)

@@ -1,5 +1,6 @@
 # Java Streams & Lambdas Interview Questions & Study Guide
 
+> **Previous:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)
 > **Next:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)
 
 ## Overview
@@ -662,4 +663,5 @@ OPTIONAL
 
 ---
 
+> **Previous:** [Java Enums Interview Questions & Study Guide](Java_Enums_Guide.md)
 > **Next:** [Java Multithreading & Concurrency Interview Guide](Java_Multithreading_Concurrency_Guide.md)

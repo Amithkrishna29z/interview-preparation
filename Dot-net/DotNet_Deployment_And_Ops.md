@@ -1,5 +1,6 @@
 # .NET Deployment & Production Ops (for Java Developers)
 
+> **Previous:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)
 > **Next:** [Microsoft SQL Server — A Study Guide for .NET Developers (Coming From Java/MySQL)](SQL_Server_Guide_For_DotNet.md)
 
 ## Overview
@@ -460,4 +461,5 @@ GOLDEN RULES:
 
 ---
 
+> **Previous:** [Capstone: Build a Complete CRUD Web API (for Java Developers)](DotNet_CRUD_WebAPI_Capstone.md)
 > **Next:** [Microsoft SQL Server — A Study Guide for .NET Developers (Coming From Java/MySQL)](SQL_Server_Guide_For_DotNet.md)

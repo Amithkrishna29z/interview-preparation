@@ -1,5 +1,6 @@
 # Spring Boot API Documentation with springdoc-openapi / Swagger UI
 
+> **Previous:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)
 > **Next:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)
 
 ## Overview
@@ -423,4 +424,5 @@ TOP PITFALLS:
 
 ---
 
+> **Previous:** [REST API & HTTP Concepts Interview Questions](REST_API_HTTP_Interview_Questions.md)
 > **Next:** [Spring Security & JWT Interview Questions](Spring_Security_JWT_Interview_Questions.md)

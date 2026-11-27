@@ -1,5 +1,6 @@
 # Capstone: Build a Complete CRUD Web API (for Java Developers)
 
+> **Previous:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)
 > **Next:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)
 
 ## Overview
@@ -695,4 +696,5 @@ GOLDEN RULES:
 
 ---
 
+> **Previous:** [Modern C# Language Features, C# 8–12 (for Java Developers)](CSharp_Modern_Language_Features.md)
 > **Next:** [.NET Deployment & Production Ops (for Java Developers)](DotNet_Deployment_And_Ops.md)

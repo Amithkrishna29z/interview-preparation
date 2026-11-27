@@ -1,5 +1,6 @@
 # Spring AOP and Bean Lifecycle — Complete Interview Guide
 
+> **Previous:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)
 > **Next:** [Spring / Jakarta Bean Validation Interview Questions & Study Guide](Spring_Bean_Validation_Guide.md)
 
 > **Start here.** Two things get asked in almost every interview: (1) the **order of the bean lifecycle** — when does Spring build a bean, inject dependencies, run init methods, and create proxies? and (2) **how proxies make `@Transactional` (and `@Async`, `@Cacheable`) work** — because once you understand the proxy idea, the "self-invocation" and "private method" gotchas make sense. Everything builds on: *instantiate → inject → initialize → wrap in proxy → use → destroy*.
@@ -445,4 +446,5 @@ Prototype in singleton → injected once, acts singleton. Fix: ObjectProvider / 
 
 ---
 
+> **Previous:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)
 > **Next:** [Spring / Jakarta Bean Validation Interview Questions & Study Guide](Spring_Bean_Validation_Guide.md)

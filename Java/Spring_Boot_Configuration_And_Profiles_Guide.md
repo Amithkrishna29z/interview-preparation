@@ -1,5 +1,6 @@
 # Spring Boot Configuration & Profiles
 
+> **Previous:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)
 > **Next:** [Spring Boot DTOs & Entity↔DTO Mapping Guide](Spring_Boot_DTOs_And_Mapping_Guide.md)
 
 > **How to use this guide (junior dev):** The single most asked question here is **"How do you manage different DB credentials per environment?"** — start with [section 4](#4-profiles-dev--prod--staging) and be able to explain it out loud. After that, cover `@ConfigurationProperties` and the config precedence order. Everything else supports those two.
@@ -418,4 +419,5 @@ COMMON ENV VARS SPRING BOOT READS
 
 ---
 
+> **Previous:** [Spring Boot Junior Developer Interview Questions & Answers](Spring_Boot_Junior_Developer_Interview_Questions.md)
 > **Next:** [Spring Boot DTOs & Entity↔DTO Mapping Guide](Spring_Boot_DTOs_And_Mapping_Guide.md)

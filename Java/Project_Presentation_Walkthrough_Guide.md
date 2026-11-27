@@ -1,5 +1,6 @@
 # Project Presentation Walkthrough Guide
 
+> **Previous:** [HR & Behavioral Interview Questions](HR_Behavioral_Interview_Questions.md)
 > **Next:** [Full Stack Junior Java Developer — Interview Master Cheat Sheet](MASTER_CHEAT_SHEET.md)
 
 ## Overview
@@ -364,4 +365,5 @@ Login → backend validates → signs JWT → frontend stores in localStorage �
 
 ---
 
+> **Previous:** [HR & Behavioral Interview Questions](HR_Behavioral_Interview_Questions.md)
 > **Next:** [Full Stack Junior Java Developer — Interview Master Cheat Sheet](MASTER_CHEAT_SHEET.md)

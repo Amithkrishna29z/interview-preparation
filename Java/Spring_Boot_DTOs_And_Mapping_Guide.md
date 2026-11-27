@@ -1,5 +1,6 @@
 # Spring Boot DTOs & Entity↔DTO Mapping Guide
 
+> **Previous:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)
 > **Next:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)
 
 ## Overview
@@ -478,4 +479,5 @@ Common pitfalls:
 
 ---
 
+> **Previous:** [Spring Boot Configuration & Profiles](Spring_Boot_Configuration_And_Profiles_Guide.md)
 > **Next:** [Spring Boot Practical Features Guide](Spring_Boot_Practical_Features_Guide.md)

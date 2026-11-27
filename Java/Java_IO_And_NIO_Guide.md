@@ -1,5 +1,6 @@
 # Java I/O and NIO Study Guide
 
+> **Previous:** [Java Modern Features: Java 9 to Java 21 — Complete Interview Guide](Java_Modern_Features_9_to_21.md)
 > **Next:** [Java Annotations & Reflection — Interview Study Guide](Java_Reflection_And_Annotations_Guide.md)
 
 ## Overview
@@ -558,4 +559,5 @@ TOP MISTAKES
 
 ---
 
+> **Previous:** [Java Modern Features: Java 9 to Java 21 — Complete Interview Guide](Java_Modern_Features_9_to_21.md)
 > **Next:** [Java Annotations & Reflection — Interview Study Guide](Java_Reflection_And_Annotations_Guide.md)

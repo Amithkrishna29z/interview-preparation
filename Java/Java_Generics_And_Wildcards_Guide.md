@@ -1,5 +1,6 @@
 # Java Generics & Wildcards Study Guide
 
+> **Previous:** [Java Exception Handling Interview Questions & Study Guide](Java_Exception_Handling_Guide.md)
 > **Next:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)
 
 ## Overview
@@ -469,4 +470,5 @@ TOP GOTCHAS:
 
 ---
 
+> **Previous:** [Java Exception Handling Interview Questions & Study Guide](Java_Exception_Handling_Guide.md)
 > **Next:** [equals() and hashCode() Contract — Interview Study Guide](Java_Equals_And_HashCode_Guide.md)

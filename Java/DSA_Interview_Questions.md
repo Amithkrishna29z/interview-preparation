@@ -1,5 +1,6 @@
 # Data Structures & Algorithms (DSA) Interview Questions
 
+> **Previous:** [World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)](World_Class_Software_Engineer_Roadmap.md)
 > **Next:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)
 
 > **Goal**: Crack coding rounds in Java developer interviews with simple, clear explanations.
@@ -539,4 +540,5 @@ It maintains a contiguous subarray between two pointers, expanding right and shr
 
 ---
 
+> **Previous:** [World-Class Software Engineer Roadmap — Deferred (Junior Slice Kept)](World_Class_Software_Engineer_Roadmap.md)
 > **Next:** [Dynamic Programming — Interview Preparation Guide](DSA_Dynamic_Programming.md)
