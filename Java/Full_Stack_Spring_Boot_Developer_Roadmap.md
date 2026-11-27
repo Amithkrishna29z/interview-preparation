@@ -1,5 +1,7 @@
 # Full-Stack Spring Boot Developer — Roadmap & Index
 
+> ⬅ Back to [main README](../README.md) for the overview of both study tracks (Java + .NET).
+
 Learning path for a **junior full-stack Spring Boot** role. Follow phases top to bottom; each builds on the previous.
 
 Priority markers: 🎯 Must-know · ⭐ Should-know · 🔭 Awareness only

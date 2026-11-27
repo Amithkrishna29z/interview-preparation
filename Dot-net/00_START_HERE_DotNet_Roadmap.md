@@ -1,5 +1,7 @@
 # 🚀 .NET Study Roadmap for Java Developers — START HERE
 
+> ⬅ Back to [main README](../README.md) for the overview of both study tracks (Java + .NET).
+
 > **Who this is for:** You already know **Java** and want to land a **junior .NET / C# developer** job. This folder mirrors your `Java/` study guides, but for the .NET world — and **every topic is mapped back to its Java equivalent** so you learn by translation, not from scratch.
 
 ---
